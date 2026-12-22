@@ -7,7 +7,7 @@ const d = post.data;
 ---
 <li class="border-b border-line" data-cats={d.categories.join(" ")}>
   <a href={`/news/${post.id}`} class="group grid grid-cols-[1fr_auto] items-center gap-5 py-4 sm:grid-cols-[8rem_1fr_auto]">
-    <time datetime={isoDate(d.date)} class="col-span-2 -mb-4 text-sm text-muted sm:col-span-1 sm:mb-0 sm:text-base">{fmtDate(d.date)}</time>
+    <time datetime={isoDate(d.date)} class="col-span-2 -mb-4 font-mono text-[0.8rem] text-muted sm:col-span-1 sm:mb-0">{fmtDate(d.date)}</time>
     <h3 class="font-sans text-lg leading-snug font-medium group-hover:text-nucleus group-hover:underline group-hover:underline-offset-3">{d.title}</h3>
     {thumb && d.cover && <Image src={d.cover} alt="" width={192} height={128} fit="cover" position="attention" class="h-16 w-24 object-cover" />}
   </a>

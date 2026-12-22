@@ -15,9 +15,9 @@ const full = await Promise.all(photos.map((p) => getImage({ src: p, width: Math.
 <dialog id="viewer" class="m-auto max-h-none max-w-none bg-transparent backdrop:bg-night/90" aria-label="Photo viewer" data-dark>
   <img id="viewer-img" alt="" class="max-h-[84vh] max-w-[94vw] object-contain" />
   <div class="mt-3 flex justify-center gap-3 text-white">
-    <button type="button" data-step="-1" class="border border-white/50 px-4 py-2 hover:bg-white hover:text-navy">Previous</button>
-    <button type="button" data-step="1" class="border border-white/50 px-4 py-2 hover:bg-white hover:text-navy">Next</button>
-    <button type="button" data-close class="border border-white/50 px-4 py-2 hover:bg-white hover:text-navy">Close</button>
+    <button type="button" data-step="-1" class="border border-white/50 px-4 py-2 hover:bg-white hover:text-night">Previous</button>
+    <button type="button" data-step="1" class="border border-white/50 px-4 py-2 hover:bg-white hover:text-night">Next</button>
+    <button type="button" data-close class="border border-white/50 px-4 py-2 hover:bg-white hover:text-night">Close</button>
   </div>
 </dialog>
 <script>

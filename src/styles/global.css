@@ -1,24 +1,43 @@
 @import "tailwindcss";
 
-/* Colours come from the lab's own images: the navy of the logo, and the blue
-   nuclei and orange signal of the micrograph on the home page. */
+/* Fonts and warm neutrals suggested by xinshilab.com. The navy and orange are
+   the lab's own: its logo, and the signal in the home page micrograph.
+   To change the look, edit the two lists of colours below. */
 @theme {
-  --color-ink: #16183a;
-  --color-navy: #262262;
-  --color-nucleus: #3a45c4;
-  --color-signal: #f59a1f;
-  --color-mist: #eef0f8;
-  --color-line: #d5d9ea;
-  --color-muted: #555a7a;
-  --color-night: #06060f;
+  --color-paper: #faf6ee;   /* page */
+  --color-mist: #f1ebdf;    /* tinted bands */
+  --color-line: #ddd3c2;
+  --color-ink: #1d1a16;     /* text */
+  --color-muted: #5f584d;   /* quieter text */
+  --color-navy: #262262;    /* headings */
+  --color-nucleus: #3a45c4; /* links */
+  --color-signal: #f59a1f;  /* accent */
+  --color-panel: #1d1a16;   /* footer */
+  --color-night: #0b0a08;   /* behind the micrograph */
 
-  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
   --font-serif: "Newsreader Variable", ui-serif, Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+
+/* Dark version, used when a visitor's device is set to dark. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-paper: #14120f;
+    --color-mist: #1d1a16;
+    --color-line: #38322a;
+    --color-ink: #ebe4d6;
+    --color-muted: #b0a899;
+    --color-navy: #ebe4d6;
+    --color-nucleus: #9fb0ff;
+    --color-panel: #1d1a16;
+  }
 }
 
 @layer base {
   html { scroll-padding-top: 6rem; }
-  body { @apply bg-white font-sans text-ink antialiased; }
+  body { @apply bg-paper font-sans text-ink antialiased; }
   h1, h2, h3 { @apply font-serif; text-wrap: balance; }
   :focus-visible { @apply outline-2 outline-offset-3 outline-nucleus; }
   [data-dark] :focus-visible { @apply outline-signal; }

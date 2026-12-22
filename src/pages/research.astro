@@ -19,7 +19,7 @@ const themes = await Promise.all(site.themes.map(async (t) => ({
       <div class="mt-10 space-y-16">
         {t.items.map((r) => (
           <article class="grid items-start gap-7 border-t border-line pt-8 md:grid-cols-[1fr_1.25fr] md:gap-12">
-            <Image src={r.data.image} alt={`Figure for ${r.data.title}`} width={Math.min(900, r.data.image.width)} widths={[480, 900]} sizes="(min-width: 768px) 28rem, 92vw" class="h-auto w-full" />
+            <Image src={r.data.image} alt={`Figure for ${r.data.title}`} width={Math.min(900, r.data.image.width)} widths={[480, 900]} sizes="(min-width: 768px) 28rem, 92vw" class="h-auto w-full bg-white" />
             <div>
               <h3 class="text-2xl leading-tight font-medium sm:text-[1.75rem]">{r.data.title}</h3>
               <p class="mt-1.5 text-muted">{r.data.topic}</p>

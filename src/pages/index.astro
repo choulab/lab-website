@@ -49,7 +49,7 @@ const group = posts.find((p) => p.id === site.groupPhoto);
       <div class="mt-8 grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:gap-14">
         <a href={`/news/${lead.id}`} class="group block">
           <Image src={lead.data.cover!} alt="" widths={[480, 900]} sizes="(min-width: 1024px) 32rem, 92vw" width={900} height={640} fit="cover" position="attention" class="aspect-[45/32] w-full object-cover" />
-          <time datetime={isoDate(lead.data.date)} class="mt-4 block text-muted">{fmtDate(lead.data.date)}</time>
+          <time datetime={isoDate(lead.data.date)} class="mt-4 block font-mono text-[0.8rem] text-muted">{fmtDate(lead.data.date)}</time>
           <h3 class="mt-1 text-2xl leading-tight group-hover:text-nucleus group-hover:underline group-hover:underline-offset-4">{lead.data.title}</h3>
         </a>
         <ul class="-mt-4">{rest.map((p) => <NewsRow post={p} thumb={false} />)}</ul>

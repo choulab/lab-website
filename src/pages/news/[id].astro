@@ -16,7 +16,7 @@ const { Content } = await render(post);
   <article class="wrap py-12 sm:py-16">
     <p><a class="link" href="/news">All news</a></p>
     <h1 class="mt-4 max-w-4xl text-3xl leading-tight font-medium tracking-tight text-navy sm:text-[2.75rem]">{d.title}</h1>
-    <time datetime={isoDate(d.date)} class="mt-3 block text-lg text-muted">{fmtDate(d.date)}</time>
+    <time datetime={isoDate(d.date)} class="mt-3 block font-mono text-sm text-muted">{fmtDate(d.date)}</time>
     {post.body?.trim() && <div class="prose-lab mt-7 text-lg"><Content /></div>}
     {d.cover && d.photos.length === 0 && <Image src={d.cover} alt={`Photo for: ${d.title}`} width={Math.min(1600, d.cover.width)} widths={[640, 1200, 1600].filter((w) => w <= d.cover!.width)} sizes="(min-width: 1152px) 68rem, 92vw" class="mt-9 h-auto max-h-[80vh] w-auto max-w-full" loading="eager" />}
     {d.photos.length > 0 && <div class="mt-9"><Photos photos={d.cover ? [d.cover, ...d.photos] : d.photos} label={d.title} /></div>}

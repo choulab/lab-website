@@ -5,7 +5,7 @@ import NewsRow from "../../components/NewsRow.astro";
 import { getNews, groupByYear } from "../../lib/content";
 const posts = await getNews();
 const years = groupByYear(posts, (p) => p.data.date);
-const chip = "border border-navy px-4 py-1.5 font-medium text-navy hover:bg-white aria-pressed:bg-navy aria-pressed:text-white";
+const chip = "border border-navy px-4 py-1.5 font-medium text-navy hover:bg-paper aria-pressed:bg-navy aria-pressed:text-paper";
 ---
 <Base title="News" description="News from the Chou Lab at the University of Toronto.">
   <PageTitle title="News">
