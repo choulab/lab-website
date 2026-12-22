@@ -1,0 +1,97 @@
+# Browser editing at https://app.pagescms.org (sign in with GitHub).
+settings:
+  content:
+    merge: true
+media:
+  - name: images
+    label: Photos
+    input: src/assets
+    output: /src/assets
+content:
+  - name: news
+    label: News and lab life
+    type: collection
+    path: src/content/news
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view: { fields: [title, date], primary: title, default: { sort: date, order: desc } }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - name: categories
+        label: Show on
+        type: select
+        required: true
+        options:
+          multiple: true
+          values:
+            - { value: news, label: News (home page) }
+            - { value: lab-life, label: Lab life }
+      - { name: cover, label: Main photo, type: image, options: { media: images } }
+      - { name: photos, label: More photos, type: image, list: true, options: { media: images } }
+      - { name: body, label: Text, type: rich-text }
+  - name: people
+    label: People
+    type: collection
+    path: src/content/people
+    filename: "{primary}.md"
+    view: { fields: [name, role, status], primary: name }
+    fields:
+      - { name: name, label: Name, type: string, required: true }
+      - { name: status, label: Status, type: select, required: true, options: { values: [current, alumni] } }
+      - { name: role, label: Role (alumni - degree and year), type: string, required: true }
+      - { name: now, label: Current position (alumni), type: string }
+      - { name: note, label: Note, type: string }
+      - { name: photo, label: Portrait, type: image, options: { media: images } }
+      - { name: interests, label: Interests, type: string, list: true }
+      - name: education
+        label: Education
+        type: object
+        list: true
+        fields:
+          - { name: degree, type: string, required: true }
+          - { name: institution, type: string, required: true }
+          - { name: year, type: number, required: true }
+      - name: links
+        label: Links
+        type: object
+        fields:
+          - { name: email, type: string }
+          - { name: scholar, type: string }
+          - { name: orcid, type: string }
+          - { name: linkedin, type: string }
+          - { name: twitter, type: string }
+          - { name: github, type: string }
+          - { name: website, type: string }
+      - { name: citedAs, label: Name in author lists (e.g. Tseng CY), type: string, list: true }
+      - { name: body, label: Biography, type: rich-text }
+  - name: publications
+    label: Publications
+    type: collection
+    path: src/content/publications
+    filename: "{primary}.md"
+    view: { fields: [title, journal, date], primary: title, default: { sort: date, order: desc } }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: authors, label: Authors in order (e.g. Chou LYT), type: string, list: true, required: true }
+      - { name: coFirst, label: Co-first authors, type: string, list: true }
+      - { name: corresponding, label: Corresponding authors, type: string, list: true }
+      - { name: journal, label: Journal, type: string, required: true }
+      - { name: citation, label: "Year, volume (issue), pages", type: string }
+      - { name: date, label: Online date, type: date, required: true }
+      - { name: doi, label: "DOI (starts with 10.)", type: string }
+      - { name: preprint, label: Preprint link, type: string }
+      - { name: type, label: Type, type: select, options: { values: [article, review] } }
+      - { name: note, label: Note, type: string }
+      - { name: draft, label: Hide from site, type: boolean }
+  - name: research
+    label: Research projects
+    type: collection
+    path: src/content/research
+    filename: "{primary}.md"
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: theme, label: Theme, type: select, required: true, options: { values: [therapeutics, analytics] } }
+      - { name: topic, label: Topic, type: string, required: true }
+      - { name: order, label: Order, type: number, required: true }
+      - { name: image, label: Figure, type: image, required: true, options: { media: images } }
+      - { name: body, label: Text, type: rich-text }

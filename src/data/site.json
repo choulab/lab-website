@@ -1,0 +1,55 @@
+{
+  "name": "Chou Lab",
+  "longName": "Chou Lab at the University of Toronto",
+  "headline": "Programmable molecular and nanotechnologies for next-generation analytics and precision medicine",
+  "affiliation": "Institute of Biomedical Engineering, University of Toronto",
+  "description": "Chou Lab at the University of Toronto: Programmable molecular and nanotechnologies for next-generation analytics and precision medicine",
+  "mission": "Our mission is to enable precision and personalized approaches to medicine via the development of molecular and nanoscale technologies that are amenable to rational design (i.e. programmable).",
+  "missionDetail": "Our current efforts largely focus on engineering immune-based therapies to treat cancer and cellular diagnostics. We are an interdisciplinary research laboratory working at the intersection of nanotechnology, molecular engineering, immunology, and computational biology.",
+  "themes": [
+    {
+      "id": "therapeutics",
+      "title": "Immune-therapeutics and personalized vaccines",
+      "short": "Therapeutics",
+      "tagline": "Exploring the nano-immune interface to engineer synthetic immunity",
+      "text": "In defense of a vast border, our immune system has evolved intricate mechanisms to recognize pathogenic microbes such as viruses and bacteria. Using a range of techniques - DNA nanotechnology, molecular engineering, materials chemistry - we can engineer biosynthetic nanotechnologies that recapitulate the signals presented by these pathogens. We are using this capability to develop therapeutic strategies that direct powerful immune responses against complex diseases such as cancer."
+    },
+    {
+      "id": "analytics",
+      "title": "Molecular and single-cell technologies",
+      "short": "Analytics",
+      "tagline": "Integrating materials with DNA nanotechnology to enhance quantitative measurements",
+      "text": "Much of what happens inside the body is hidden to us, but are collectively encoded by incredible cell-type diversity and cell-cell interaction networks. We combine seemingly distant fields - DNA nanotechnology, machine learning, imaging, and microfabrication - to develop assays with unprecedented abilities to unravel this complexity of biological systems, dissect cell phenotypes, and diagnose diseases."
+    }
+  ],
+  "groupPhoto": "26-10-21-group-photos",
+  "email": "leo.chou@utoronto.ca",
+  "phone": "416-946-8019",
+  "address": ["164 College Street", "Toronto, Ontario M5S 3G9", "Canada"],
+  "directions": "4th floor of the Rosebrugh Building, Room 420",
+  "map": "https://www.google.com/maps/search/?api=1&query=Rosebrugh+Building+164+College+Street+Toronto",
+  "links": [
+    { "label": "Google Scholar", "href": "https://scholar.google.ca/citations?user=SmitgU0AAAAJ&hl=en" },
+    { "label": "X / Twitter", "href": "https://twitter.com/leochou0814" },
+    { "label": "GitHub", "href": "https://github.com/choulab" }
+  ],
+  "resources": [
+    {
+      "heading": "Protocols",
+      "items": [
+        { "label": "origamiFISH", "href": "https://www.protocols.io/view/origamifish-cell-culture-kxygx33pwg8j/v1" }
+      ]
+    }
+  ],
+  "join": {
+    "intro": [
+      "We are always looking for highly creative and driven people to join us. We strive to create a collaborative and supportive environment for research & innovation. We embrace transparency, sharing, communication, and collaboration. If you have any questions about our work or you are interested in joining us, please feel free to get in touch with us!",
+      "Science is hard, but it should also be really fun. You could be doing many different things in life, and you chose science, so we are here to make sure that that choice is as rewarding as can be (and it will be!). To do that, we work together to create a lab environment that is supportive, collaborative, and dynamic, and ensure that all of its team members are driven, curious, passionate, and participatory. In addition to scientific excellence, our goal is to make every one of our team members become the best version of themselves through this training experience."
+    ],
+    "openings": [
+      { "title": "Postdocs", "text": "Prospective postdoctoral scholars should send Leo an email and discuss your research interests (include your CV and contact details of three references). It would be great if you can suggest potential topics you are interested in working on. You're certainly not bound by this, it is merely a starting point of conversation." },
+      { "title": "Graduate students", "text": "We are always looking for highly motivated students with a passion for engineering biology and developing new biomedical technologies to join our mission-driven and dynamic work environment. Prospective students should send Leo an email to introduce yourself, what your interests are, along with your up-to-date CV and transcript." },
+      { "title": "Undergraduate students", "text": "We offer a limited number of fully-funded summer internship positions each year. Our lab can also sponsor undergraduate design competitions and thesis projects. Interested individuals are advised to email Leo early in the year to introduce yourself, your interests, along with your CV and transcript." }
+    ]
+  }
+}

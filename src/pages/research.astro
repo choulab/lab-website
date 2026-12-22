@@ -1,0 +1,33 @@
+---
+import { getCollection, render } from "astro:content";
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import PageTitle from "../components/PageTitle.astro";
+import site from "../data/site.json";
+const all = (await getCollection("research")).sort((a, b) => a.data.order - b.data.order);
+const themes = await Promise.all(site.themes.map(async (t) => ({
+  ...t,
+  items: await Promise.all(all.filter((r) => r.data.theme === t.id).map(async (r) => ({ ...r, Content: (await render(r)).Content }))),
+})));
+---
+<Base title="Research" description={site.mission}>
+  <PageTitle title="Research" lead={site.mission} />
+  {themes.map((t) => (
+    <section id={t.id} class="wrap py-14 sm:py-20">
+      <h2 class="section-title text-navy">{t.short}</h2>
+      <p class="mt-2 font-serif text-xl text-muted italic">{t.tagline}</p>
+      <div class="mt-10 space-y-16">
+        {t.items.map((r) => (
+          <article class="grid items-start gap-7 border-t border-line pt-8 md:grid-cols-[1fr_1.25fr] md:gap-12">
+            <Image src={r.data.image} alt={`Figure for ${r.data.title}`} width={Math.min(900, r.data.image.width)} widths={[480, 900]} sizes="(min-width: 768px) 28rem, 92vw" class="h-auto w-full" />
+            <div>
+              <h3 class="text-2xl leading-tight font-medium sm:text-[1.75rem]">{r.data.title}</h3>
+              <p class="mt-1.5 text-muted">{r.data.topic}</p>
+              <div class="prose-lab mt-4"><r.Content /></div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+</Base>

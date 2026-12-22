@@ -1,0 +1,46 @@
+---
+import Base from "../layouts/Base.astro";
+import PageTitle from "../components/PageTitle.astro";
+import PubItem from "../components/PubItem.astro";
+import { getPeople, getPublications } from "../lib/content";
+const pubs = await getPublications();
+const { all } = await getPeople();
+// Papers before this date were published before the lab's own first paper.
+const LAB = new Date("2021-01-01");
+const groups = [
+  ["Chou Lab, University of Toronto", pubs.filter((p) => p.entry.data.date >= LAB)],
+  ["Before University of Toronto", pubs.filter((p) => p.entry.data.date < LAB)],
+] as const;
+---
+<Base title="Publications" description="Publications from the Chou Lab at the University of Toronto.">
+  <PageTitle title="Publications">
+    <label class="mt-6 block max-w-md">
+      <span class="text-muted">Search by title, author or journal</span>
+      <input id="q" type="search" autocomplete="off" class="mt-1.5 block w-full border border-muted bg-white px-4 py-2.5" />
+    </label>
+  </PageTitle>
+  <div class="wrap py-10">
+    <p class="text-muted"><sup>*</sup> co-first authors &nbsp; <sup>‡</sup> corresponding author</p>
+    {groups.map(([title, list]) => (
+      <section data-group class="mt-10">
+        <h2 class="border-b-4 border-navy pb-3 text-2xl font-medium sm:text-3xl">{title}</h2>
+        <ol class="divide-y divide-line">{list.map(({ entry, number }) => <PubItem pub={entry} people={all} number={number} />)}</ol>
+      </section>
+    ))}
+    <p id="none" class="py-10 text-lg" hidden>No papers match that search. Try a surname or one word from the title.</p>
+  </div>
+</Base>
+<script>
+  const q = document.getElementById("q") as HTMLInputElement;
+  const fold = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/ø/g, "o");
+  const pubs = [...document.querySelectorAll<HTMLElement>(".pub")].map((el) => ({ el, text: fold(el.dataset.search!) }));
+  const run = () => {
+    const words = fold(q.value).split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const p of pubs) { const ok = words.every((w) => p.text.includes(w)); p.el.hidden = !ok; if (ok) n++; }
+    document.querySelectorAll<HTMLElement>("[data-group]").forEach((g) => (g.hidden = !g.querySelector(".pub:not([hidden])")));
+    document.getElementById("none")!.hidden = n > 0;
+  };
+  q.addEventListener("input", run);
+  if (q.value) run();
+</script>

@@ -1,48 +1,41 @@
-# [Hugo Research Group Theme](https://github.com/wowchemy/starter-hugo-research-group)
+# Chou Lab website
 
-[![Screenshot](./preview.png)](https://wowchemy.com/hugo-themes/)
+The source for [choulab.org](https://choulab.org). Built with [Astro](https://astro.build) and [Tailwind CSS](https://tailwindcss.com), hosted on Netlify. Merging to `master` publishes the site.
 
-The **Research Group Template** empowers your research group to easily create a beautiful website with a stunning homepage, news, academic publications, events, team profiles, and a contact form.
+## Add or change content
 
-️**Trusted by 250,000+ researchers, educators, and students.** Highly customizable via the integrated **no-code, widget-based Wowchemy page builder**, making every site truly personalized ⭐⭐⭐⭐⭐
+**In a browser:** sign in to [Pages CMS](https://app.pagescms.org) with a GitHub account that can edit this repository.
 
-[![Get Started](https://img.shields.io/badge/-Get%20started-ff4655?style=for-the-badge)](https://wowchemy.com/hugo-themes/)
-[![Discord](https://img.shields.io/discord/722225264733716590?style=for-the-badge)](https://discord.com/channels/722225264733716590/742892432458252370/742895548159492138)  
-[![Twitter Follow](https://img.shields.io/twitter/follow/wowchemy?label=Follow%20on%20Twitter)](https://twitter.com/wowchemy)
+**By hand:** each item is one Markdown file. Copy an existing file and edit it.
 
-Easily write technical content with plain text Markdown, LaTeX math, diagrams, RMarkdown, or Jupyter, and import publications from BibTeX.
+| To change | Edit |
+|---|---|
+| News and lab photos | `src/content/news/`, with photos in `src/assets/news/<post>/` |
+| People | `src/content/people/`, with portraits in `src/assets/people/` |
+| Publications | `src/content/publications/` |
+| Research projects | `src/content/research/` |
+| Mission, Join us, Resources, address | `src/data/site.json` |
+| Colours and fonts | `src/styles/global.css` |
 
-[Check out the latest demo](https://research-group.netlify.app/) of what you'll get in less than 60 seconds, or [view the showcase](https://wowchemy.com/creators/).
+- A post tagged `news` appears on the home page. A post tagged `lab-life` with a cover photo appears on Lab life. Use both if both apply.
+- When someone graduates, change `status` to `alumni`, set `role` to their degree and year, and put their new job in `now`.
+- `citedAs` is how a person appears in author lists (such as `Tseng CY`). It links papers to people.
+- `draft: true` hides a publication.
+- To change the group photo on the home page, set `groupPhoto` in `site.json` to the file name of a news post.
 
-The integrated [**Wowchemy**](https://wowchemy.com) website builder and CMS makes it easy to create a beautiful website for free. Edit your site in the CMS (or your favorite editor), generate it with [Hugo](https://github.com/gohugoio/hugo), and deploy with GitHub or Netlify. Customize anything on your site with widgets, light/dark themes, and language packs.
+If a file has a mistake, such as a missing photo or a bad date, the build stops with a message and the live site stays as it was.
 
-- 👉 [**Get Started**](https://wowchemy.com/hugo-themes/)
-- 📚 [View the **documentation**](https://wowchemy.com/docs/)
-- 💬 [Chat with the **Wowchemy research community**](https://discord.gg/z8wNYzb) or [**Hugo community**](https://discourse.gohugo.io)
-- ⬇️ **Automatically import citations from BibTeX** with the [Hugo Academic CLI](https://github.com/wowchemy/hugo-academic-cli)
-- 🐦 Share your new site with the community: [@wowchemy](https://twitter.com/wowchemy) [@GeorgeCushen](https://twitter.com/GeorgeCushen) [#MadeWithWowchemy](https://twitter.com/search?q=%23MadeWithWowchemy&src=typed_query)
-- 🗳 [Take the survey and help us improve #OpenSource](https://forms.gle/NioD9VhUg7PNmdCAA)
-- 🚀 [Contribute improvements](https://github.com/wowchemy/wowchemy-hugo-themes/blob/main/.github/contributing.md) or [suggest improvements](https://github.com/wowchemy/wowchemy-hugo-themes/issues)
-- ⬆️ **Updating?** View the [Update Guide](https://wowchemy.com/docs/hugo-tutorials/update/) and [Release Notes](https://github.com/wowchemy/wowchemy-hugo-themes/releases)
+## Run it on your computer
 
-## We ask you, humbly, to support this open source movement
+Needs [Node.js](https://nodejs.org) 22.12 or later.
 
-Today we ask you to defend the open source independence of the Wowchemy website builder and themes 🐧
+```
+npm install
+npm run dev
+```
 
-We're an open source movement that depends on your support to stay online and thriving, but 99.9% of our creators don't give; they simply look the other way.
+Then open http://localhost:4321.
 
-### [❤️ Click here to become a GitHub Sponsor, unlocking awesome perks such as _exclusive academic templates and widgets_](https://github.com/sponsors/gcushen)
+## Credits
 
-## Demo credits
-
-Please replace the demo images with your own.
-
-- [Female scientist](https://unsplash.com/photos/uVnRa6mOLOM)
-- [2 Coders](https://unsplash.com/photos/kwzWjTnDPLk)
-- [Cafe](https://unsplash.com/photos/RnDGGnMEOao)
-- Blog posts
-  - https://unsplash.com/photos/AndE50aaHn4
-  - https://unsplash.com/photos/OYzbqk2y26c
-- Avatars
-  - https://unsplash.com/photos/5yENNRbbat4
-  - https://unsplash.com/photos/WNoLnJo7tS8
+Started from the [Cohen Lab template](https://github.com/bchcohenlab/lab-website-template) (MIT licence, in `LICENSE-template`).

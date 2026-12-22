@@ -1,0 +1,39 @@
+---
+import { Image } from "astro:assets";
+import logo from "../assets/site/logo.png";
+import site from "../data/site.json";
+const items = [
+  ["Research", "/research"], ["Publications", "/publications"], ["People", "/people"],
+  ["News", "/news"], ["Lab life", "/lab-life"], ["Resources", "/resources"], ["Join us", "/join"],
+];
+const here = Astro.url.pathname.replace(/\/$/, "") || "/";
+const active = (href: string) => here === href || here.startsWith(href + "/");
+---
+<header class="sticky top-0 z-40 border-b border-line bg-white">
+  <nav class="wrap flex h-18 items-center justify-between" aria-label="Main">
+    <a href="/" class="flex items-center gap-3">
+      <Image src={logo} alt="" width={88} height={88} class="size-11" loading="eager" />
+      <span class="font-serif text-2xl font-medium tracking-tight text-navy">{site.name}</span>
+    </a>
+    <button id="menu-btn" type="button" class="-mr-2 p-2 lg:hidden" aria-controls="menu" aria-expanded="false">
+      <span class="sr-only">Menu</span>
+      <svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" /></svg>
+    </button>
+    <ul id="menu" class="absolute inset-x-0 top-full hidden border-b border-line bg-white px-5 py-3 data-open:block sm:px-8 lg:static lg:flex lg:gap-7 lg:border-0 lg:p-0">
+      {items.map(([label, href]) => (
+        <li>
+          <a href={href} aria-current={active(href) ? "page" : undefined}
+            class:list={["block py-2.5 text-[0.97rem] font-medium lg:border-b-2 lg:py-1", active(href) ? "text-navy lg:border-signal" : "text-muted hover:text-navy lg:border-transparent"]}>{label}</a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+</header>
+<script>
+  const btn = document.getElementById("menu-btn");
+  const menu = document.getElementById("menu");
+  btn?.addEventListener("click", () => {
+    const open = menu!.toggleAttribute("data-open");
+    btn.setAttribute("aria-expanded", String(open));
+  });
+</script>

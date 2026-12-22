@@ -1,0 +1,13 @@
+---
+import Base from "../layouts/Base.astro";
+import PageTitle from "../components/PageTitle.astro";
+import site from "../data/site.json";
+---
+<Base title="Resources" description="Protocols and resources from the Chou Lab.">
+  <PageTitle title="Resources" />
+  <div class="wrap min-h-[30vh] py-12">
+    {site.resources.map((r) => (
+      <section><h2 class="section-title">{r.heading}</h2><ul class="mt-4 space-y-2 text-lg">{r.items.map((i) => <li><a class="link" href={i.href}>{i.label}</a></li>)}</ul></section>
+    ))}
+  </div>
+</Base>

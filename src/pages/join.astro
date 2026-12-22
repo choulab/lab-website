@@ -1,0 +1,23 @@
+---
+import Base from "../layouts/Base.astro";
+import PageTitle from "../components/PageTitle.astro";
+import site from "../data/site.json";
+---
+<Base title="Join us" description="How to join the Chou Lab as a postdoc, graduate student or undergraduate.">
+  <PageTitle title="Join us" />
+  <div class="wrap grid gap-14 py-12 sm:py-16 lg:grid-cols-[1fr_20rem]">
+    <div>
+      <div class="prose-lab text-lg">{site.join.intro.map((t) => <p>{t}</p>)}</div>
+      {site.join.openings.map((o) => (
+        <section class="mt-10 border-t border-line pt-7"><h2 class="text-2xl font-medium sm:text-3xl">{o.title}</h2><p class="mt-3 max-w-[68ch] leading-relaxed">{o.text}</p></section>
+      ))}
+    </div>
+    <aside class="h-fit bg-navy p-7 text-white" data-dark>
+      <h2 class="text-2xl">Get in touch</h2>
+      <p class="mt-4"><a class="font-semibold underline underline-offset-3" href={`mailto:${site.email}`}>{site.email}</a></p>
+      <p class="mt-1"><a href={`tel:+1${site.phone.replace(/\D/g, "")}`}>{site.phone}</a></p>
+      <address class="mt-5 text-white/85 not-italic">{site.address.map((l) => <p>{l}</p>)}<p class="mt-2">{site.directions}</p></address>
+      <p class="mt-5"><a class="underline underline-offset-3" href={site.map}>Open in Google Maps</a></p>
+    </aside>
+  </div>
+</Base>

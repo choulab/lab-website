@@ -1,0 +1,25 @@
+# Addresses from the previous (Hugo/Wowchemy) site
+/author/amir-g.-moghadam/*   /people/amir-moghadam/     301
+/author/ziji-david-guo/*     /people/ziji-guo/          301
+/author/:name/*              /people/:name/             301
+/authors/*                   /people/                   301
+/publication/*               /publications/             301
+/publication-type/*          /publications/             301
+/publication_types/*         /publications/             301
+/resource/*                  /resources/                301
+/projects/rx-nanomaterials/*  /research/#therapeutics  301
+/projects/rx-immunomodulation/*  /research/#therapeutics  301
+/projects/rx-vaccines/*  /research/#therapeutics  301
+/projects/dx-probe-design/*  /research/#analytics  301
+/projects/dx-cellphenotype/*  /research/#analytics  301
+/projects/dx-biocomputation/*  /research/#analytics  301
+/projects/*                  /research/                 301
+/tag/socials/*               /lab-life/                 301
+/tag/therapeutics/*          /research/#therapeutics    301
+/tag/analytics/*             /research/#analytics       301
+/tag/*                       /news/                     301
+/tags/*                      /news/                     301
+/categories/*                /news/                     301
+/index.xml                   /rss.xml                   301
+/news/index.xml              /rss.xml                   301
+/admin/*                     https://app.pagescms.org   302
