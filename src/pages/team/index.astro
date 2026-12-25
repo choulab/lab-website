@@ -4,9 +4,9 @@ import Base from "../../layouts/Base.astro";
 import PageTitle from "../../components/PageTitle.astro";
 import PersonLinks from "../../components/PersonLinks.astro";
 import Photo from "../../components/Photo.astro";
-import { getNews, getPeople, inline, yearOf } from "../../lib/content";
+import { getPosts, getPeople, inline, yearOf } from "../../lib/content";
 const { pi, members, alumni } = await getPeople();
-const photos = (await getNews()).filter((p) => p.data.cover && p.data.categories.includes("lab-life"));
+const photos = (await getPosts()).filter((p) => p.data.cover && p.data.categories.includes("lab-life"));
 const years = [...new Set(photos.map((p) => yearOf(p.data.date)))];
 ---
 <Base title="Team">

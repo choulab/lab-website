@@ -24,7 +24,7 @@ content:
         options:
           multiple: true
           values:
-            - { value: news, label: News (home page) }
+            - { value: news, label: News (News page and home page) }
             - { value: lab-life, label: Lab life (Team page) }
       - { name: cover, label: Main photo, type: image, options: { media: images } }
       - { name: crop, label: Crop of the small photo (leave empty for automatic), type: select, options: { values: [centre, top, bottom] } }

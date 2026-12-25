@@ -21,11 +21,15 @@ export const inline = (s: string) =>
 /** The same line without its links. */
 export const plain = (s: string) => s.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*([^*]+)\*/g, "$1");
 
-export async function getNews() {
+/** Every post, newest first. */
+export async function getPosts() {
   return (await getCollection("news")).sort(
     (a, b) => b.data.date.getTime() - a.data.date.getTime() || b.id.localeCompare(a.id),
   );
 }
+
+/** Posts tagged "news": the News pages, the home page and the RSS feed. */
+export const getNews = async () => (await getPosts()).filter((p) => p.data.categories.includes("news"));
 
 export async function getNewsYears() {
   const posts = await getNews();

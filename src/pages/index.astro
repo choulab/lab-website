@@ -7,7 +7,7 @@ import PubItem from "../components/PubItem.astro";
 import site from "../data/site.json";
 import { getAreas, getNews, getPublications } from "../lib/content";
 const areas = await getAreas();
-const news = (await getNews()).filter((p) => p.data.categories.includes("news")).slice(0, 4);
+const news = (await getNews()).slice(0, 4);
 const pubs = (await getPublications()).slice(0, 4);
 const head = "flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2";
 ---

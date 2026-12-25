@@ -13,7 +13,7 @@ const news = defineCollection({
     z.object({
       title: z.string(), // the headline; links go inside it: "Leo wins the [Prize](https://...)"
       date: z.coerce.date(),
-      // "news" also appears on the home page; "lab-life" also appears in the photo grid on Team.
+      // "news" puts the post on News, and on the home page while recent; "lab-life" puts it in the photo grid on Team.
       categories: z.array(z.enum(["news", "lab-life"])).min(1),
       cover: image().optional(), // the photo shown on the site
       photos: z.array(image()).default([]), // kept with the post, not shown

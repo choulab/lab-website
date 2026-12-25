@@ -22,7 +22,7 @@ The source for [choulab.org](https://choulab.org). Built with [Astro](https://as
 | Colours and fonts | `src/styles/global.css` |
 
 - A news post is a headline, a date and one photo. Links go inside the headline: `Leo wins the [McCharles Prize](https://...)`.
-- A post tagged `news` appears on the home page while it is recent. A post tagged `lab-life` with a photo appears on the Team page. Every post appears on the page for its year.
+- A post tagged `news` appears on the News page, and on the home page while it is recent. A post tagged `lab-life` with a photo appears on the Team page. Use both tags for both places.
 - For a photo that shows unpublished data, such as a poster, set `photoLimit: 600` so that the enlarged version stays small.
 - When someone graduates, change `status` to `alumni` and fill in `degree`, `end` and `now`. They move to the alumni table, and links to their old page go to Team once you add them at the top of `public/_redirects`.
 - `citedAs` lists every spelling of a person's name in author lists (such as `Tseng CY`). It links papers to people.
