@@ -13,6 +13,10 @@ design:
 \* co-first authors<br>
 ‡ corresponding author<br>
 
+[26] Tseng CY, Shen K, Lee RC, Moghadam MG, Douglas SM, Chou LYT‡<br>
+**DNA origami design controls intrinsic immunostimulatory activity**<br>
+[bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.03.771247v1). 2026/12/08.
+
 [25] Kamal K, Chiu ESY, Guo Z, Tsoi KM, Chou LYT‡<br>
 **In vivo translation of DNA origami: a virus-like particle design framework**<br>
 [Trends in Biotechnology](https://www.sciencedirect.com/science/article/pii/S0167779926002817?dgcid=author). 2026/07/26.
