@@ -2,7 +2,7 @@
 name: Ian Chen
 status: alumni
 degree: Postdoc
-start: Jan 2021
+start: "2021"
 end: "2021"
 now: "Scientist, Shennon Biotechnologies"
 photo: /src/assets/people/ian-chen.jpg
