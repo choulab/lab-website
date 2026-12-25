@@ -1,4 +1,5 @@
 ---
+type: primary
 title: Tuning the Drug Loading and Release of DNA-Assembled Gold-Nanorod Superstructures
 authors:
 - Raeesi V

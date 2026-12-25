@@ -1,5 +1,5 @@
 ---
-title: Congratulations to Eric, Travis, and Wendy on acceptance of their review paper
+title: "Congratulations to Eric, Wendy, and Travis on acceptance of their review on DNA nanostructures that direct immune cell signalling in [Advanced Healthcare Materials](https://doi.org/10.1002/adhm.202101844)"
 date: 2021-11-01
 categories:
 - news

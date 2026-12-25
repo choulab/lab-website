@@ -2,6 +2,7 @@
 name: Farshad Murtada
 status: current
 role: PhD candidate
+start: Sep 2022
 photo: /src/assets/people/farshad-murtada.jpg
 interests:
 - Synthetic Biology

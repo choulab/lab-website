@@ -1,5 +1,6 @@
 ---
 title: Chou lab welcomes Dr. Elisha Krieg from IPF Germany for a seminar and visit!
+crop: centre
 date: 2025-05-02
 categories:
 - news

@@ -1,4 +1,5 @@
 ---
+type: primary
 title: Rewireable Building Blocks for Enzyme-Powered DNA Computing Networks
 authors:
 - Lee RC

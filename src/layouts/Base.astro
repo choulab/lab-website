@@ -1,29 +1,27 @@
 ---
+import "../assets/fonts/newsreader.css";
 import "@fontsource/ibm-plex-sans/latin-400.css";
 import "@fontsource/ibm-plex-sans/latin-500.css";
-import "@fontsource/ibm-plex-sans/latin-600.css";
-import "@fontsource/ibm-plex-sans/latin-400-italic.css";
 import "@fontsource/ibm-plex-mono/latin-400.css";
-import "@fontsource-variable/newsreader";
 import "../styles/global.css";
 import site from "../data/site.json";
 import Nav from "../components/Nav.astro";
 import Footer from "../components/Footer.astro";
+import Lightbox from "../components/Lightbox.astro";
 
-interface Props { title?: string; description?: string; image?: string }
-const { title, description = site.description, image = "/og.jpg" } = Astro.props;
+interface Props { title?: string; description?: string; canonical?: string }
+const { title, description = site.description, canonical } = Astro.props;
 const pageTitle = title ? `${title} | ${site.name}` : site.longName;
-const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const url = new URL(canonical ?? Astro.url.pathname, Astro.site).href;
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="generator" content={Astro.generator} />
     <title>{pageTitle}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    <link rel="canonical" href={url} />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -32,14 +30,23 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
     <meta property="og:site_name" content={site.longName} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={new URL(image, Astro.site).href} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={new URL("/og.jpg", Astro.site).href} />
     <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline>
+      {
+        // Start from the visitor's saved choice, or else from their device setting.
+        let mode;
+        try { mode = localStorage.getItem("mode"); } catch {}
+        document.documentElement.dataset.mode = mode || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      }
+    </script>
   </head>
-  <body class="flex min-h-screen flex-col">
-    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-panel focus:px-4 focus:py-2 focus:text-white">Skip to content</a>
+  <body>
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-page focus:p-3">Skip to content</a>
     <Nav />
-    <main id="main" class="flex-1"><slot /></main>
+    <main id="main"><slot /></main>
+    <Lightbox />
     <Footer />
   </body>
 </html>

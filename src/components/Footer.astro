@@ -1,25 +1,11 @@
 ---
+import { Image } from "astro:assets";
+import Mark from "./Mark.astro";
+import blue from "../assets/site/bme-blue.png";
+import white from "../assets/site/bme-white.png";
+import pages from "../data/pages.json";
 import site from "../data/site.json";
-const year = new Date().getFullYear();
 ---
-<footer class="bg-panel text-white" data-dark>
-  <div class="wrap grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[2fr_1.4fr_1fr]">
-    <div>
-      <p class="font-serif text-2xl">{site.name}</p>
-      <p class="mt-2 max-w-xs text-white/80">{site.affiliation}</p>
-    </div>
-    <address class="space-y-1 text-white/80 not-italic">
-      {site.address.map((l) => <p>{l}</p>)}
-      <p>{site.directions}</p>
-      <p class="pt-2"><a class="underline underline-offset-3 hover:text-white" href={`mailto:${site.email}`}>{site.email}</a></p>
-      <p><a class="hover:text-white" href={`tel:+1${site.phone.replace(/\D/g, "")}`}>{site.phone}</a></p>
-    </address>
-    <ul class="space-y-1 text-white/80">
-      {site.links.map((l) => <li><a class="underline underline-offset-3 hover:text-white" href={l.href}>{l.label}</a></li>)}
-      <li><a class="underline underline-offset-3 hover:text-white" href="/rss.xml">News feed (RSS)</a></li>
-    </ul>
-  </div>
-  <div class="wrap text-sm text-white/75"><p class="border-t border-white/20 py-5">
-    © {year} {site.name}. This work is licensed under <a class="underline underline-offset-3 hover:text-white" href="https://creativecommons.org/licenses/by-nc-nd/4.0">CC BY NC ND 4.0</a>.
-  </p></div>
-</footer>
+<footer class="border-t border-line bg-band"><div class="wrap grid gap-9 py-9 md:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)_minmax(0,1.1fr)]"><div class="flex flex-col items-start gap-5"><a href="/" class="flex items-center gap-3 text-mark"><Mark class="size-11" /><span class="font-serif text-2xl leading-none text-head">Chou Lab</span></a><a href="https://bme.utoronto.ca" class="block w-full max-w-84"><Image src={blue} width={1008} format="png" alt="Institute of Biomedical Engineering, University of Toronto" class="w-full dark:hidden" /><Image src={white} width={1008} format="png" alt="Institute of Biomedical Engineering, University of Toronto" class="hidden w-full dark:block" /></a><p class="text-sm text-quiet">© {new Date().getFullYear()} {site.name}</p></div><ul class="grid grid-cols-2 content-start gap-x-6 text-[0.95rem]" aria-label="All pages">
+      {pages.map(([label, href]) => <li><a class="inline-block py-1 hover:underline hover:decoration-accent hover:underline-offset-4" href={href}>{label}</a></li>)}
+    </ul><address class="text-[0.95rem] leading-normal not-italic">Rosebrugh Building, Room 420<br>164 College Street<br>Toronto, Ontario M5S 3G9<br><a class="link mt-1.5 inline-block" href={site.map} target="_blank" rel="noopener">Directions</a><br><a class="link mt-1.5 inline-block" href={`mailto:${site.email}`}>{site.email}</a><br><span class="mt-1.5 inline-block">{site.phone}</span></address></div></footer>

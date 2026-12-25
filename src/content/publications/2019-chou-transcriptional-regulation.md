@@ -1,4 +1,5 @@
 ---
+type: primary
 title: In Vitro Transcriptional Regulation via Nucleic-Acid-Based Transcription Factors
 authors:
 - Chou LYT

@@ -1,5 +1,5 @@
 ---
-title: Leo highlights the lab at the annual Temerty Faculty of Medicine Research Showcase
+title: "Leo highlights the lab at the annual [Temerty Faculty of Medicine Research Showcase](https://tfmrs.sa.utoronto.ca/)"
 date: 2025-07-11
 categories:
 - news

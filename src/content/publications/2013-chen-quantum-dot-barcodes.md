@@ -1,4 +1,5 @@
 ---
+type: primary
 title: Fabrication of metal nanoshell quantum-dot barcodes for biomolecular detection
 authors:
 - Chen K

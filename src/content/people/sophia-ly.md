@@ -2,6 +2,7 @@
 name: Sophia Ly
 status: current
 role: PhD student
+start: Sep 2026
 photo: /src/assets/people/sophia-ly.jpg
 interests:
 - DNA technology

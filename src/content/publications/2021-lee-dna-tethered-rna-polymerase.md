@@ -1,4 +1,5 @@
 ---
+type: primary
 title: DNA-Tethered RNA Polymerase for Programmable In vitro Transcription and Molecular Computation
 authors:
 - Lee RC

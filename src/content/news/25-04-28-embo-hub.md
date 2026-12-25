@@ -1,5 +1,5 @@
 ---
-title: Leo and Aereas hosts the Toronto virtual hub for the EMBO ImmunoBiophysics symposium
+title: "Leo and Aereas host the Toronto virtual hub for the [EMBO ImmunoBiophysics symposium](https://meetings.embo.org/event/25-immunobiophysics)"
 date: 2025-04-28
 categories:
 - news

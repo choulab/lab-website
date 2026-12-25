@@ -1,5 +1,5 @@
 ---
-title: Amir and Meghan officially recognized as Vanier scholars
+title: "Amir and Meghan [officially recognized](https://discover.bme.utoronto.ca/two-bme-students-awarded-prestigious-2022-vanier-canada-graduate-scholarships/) as [Vanier scholars](https://vanier.gc.ca/en/scholar_search-chercheur_recherche_2022.html)"
 date: 2022-11-28
 categories:
 - news

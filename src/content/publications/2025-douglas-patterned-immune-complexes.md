@@ -1,4 +1,5 @@
 ---
+type: primary
 title: Patterned Antigens on DNA Origami Controls the Structure and Cellular Uptake of Immune Complexes
 authors:
 - Douglas TR

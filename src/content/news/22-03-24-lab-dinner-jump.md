@@ -1,5 +1,6 @@
 ---
 title: We finally made it happen! Annual Lab Dinner at JUMP!
+crop: centre
 date: 2022-03-24
 categories:
 - lab-life

@@ -2,6 +2,7 @@
 name: Shana Alexander
 status: current
 role: PhD candidate
+start: Sep 2021
 photo: /src/assets/people/shana-alexander.jpg
 interests:
 - DNA nanotechnology

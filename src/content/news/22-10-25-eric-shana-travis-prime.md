@@ -1,5 +1,6 @@
 ---
 title: Eric, Shana, and Travis present at the annual PRiME symposium
+crop: top
 date: 2022-10-25
 categories:
 - news

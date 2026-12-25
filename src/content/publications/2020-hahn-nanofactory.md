@@ -1,4 +1,5 @@
 ---
+type: primary
 title: Extrusion of RNA from a DNA-Origami-Based Nanofactory
 authors:
 - Hahn J

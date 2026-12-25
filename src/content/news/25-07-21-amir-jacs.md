@@ -1,5 +1,5 @@
 ---
-title: Amir's study on protecting DNA origami using PEG-grafted oligolysines now published in JACS! Congrats Amir and team!
+title: "Congratulations to Amir, Travis, Shana, and co-authors on publication of their research article on protecting DNA origami with PEG-grafted oligolysines in [JACS](https://doi.org/10.1021/jacs.5c07566)"
 date: 2025-07-21
 categories:
 - news

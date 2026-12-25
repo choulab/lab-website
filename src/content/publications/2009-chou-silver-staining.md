@@ -1,4 +1,5 @@
 ---
+type: primary
 title: Visualizing quantum dots in biological samples using silver staining
 authors:
 - Chou LYT

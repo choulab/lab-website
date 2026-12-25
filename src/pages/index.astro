@@ -1,75 +1,34 @@
 ---
-import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
+import Slider from "../components/Slider.astro";
+import Icon from "../components/Icon.astro";
 import NewsRow from "../components/NewsRow.astro";
 import PubItem from "../components/PubItem.astro";
 import site from "../data/site.json";
-import hero from "../assets/site/hero.jpg";
-import { fmtDate, getNews, getPeople, getPublications, isoDate } from "../lib/content";
-
-const posts = await getNews();
-const news = posts.filter((p) => p.data.categories.includes("news"));
-const lead = news.find((p) => p.data.cover)!;
-const rest = news.filter((p) => p !== lead).slice(0, 6);
+import { getAreas, getNews, getPublications } from "../lib/content";
+const areas = await getAreas();
+const news = (await getNews()).filter((p) => p.data.categories.includes("news")).slice(0, 4);
 const pubs = (await getPublications()).slice(0, 4);
-const { all } = await getPeople();
-const group = posts.find((p) => p.id === site.groupPhoto);
+const head = "flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2";
 ---
 <Base>
-  <section class="bg-night text-white" data-dark>
-    <div class="mx-auto grid max-w-[100rem] lg:grid-cols-[1.12fr_1fr]">
-      <div class="flex flex-col justify-center px-5 py-14 sm:px-8 lg:py-24 lg:pr-14 lg:pl-[max(2rem,calc((100vw-72rem)/2+2rem))]">
-        <h1 class="text-[2.35rem] leading-[1.1] font-medium tracking-tight sm:text-5xl xl:text-[3.5rem]">{site.headline}</h1>
-        <p class="mt-6 max-w-lg text-lg text-white/80">{site.affiliation}</p>
-        <div class="mt-9 flex flex-wrap gap-3">
-          <a href="/research" class="bg-signal px-6 py-3 font-semibold text-night hover:bg-white">See our research</a>
-          <a href="/join" class="border border-white/60 px-6 py-3 font-semibold hover:bg-white hover:text-night">Join the lab</a>
-        </div>
-      </div>
-      <div class="relative"><Image src={hero} alt="Fluorescence micrograph: cell nuclei in blue with clusters of bright orange signal between them" width={1324} widths={[640, 960, 1324]} sizes="(min-width: 1024px) 48vw, 100vw" loading="eager" fetchpriority="high" quality={78} class="h-72 w-full object-cover sm:h-96 lg:absolute lg:inset-0 lg:h-full" /></div>
-    </div>
-  </section>
-
-  <section class="wrap py-16 sm:py-24">
-    <p class="max-w-[26em] font-serif text-2xl leading-snug text-navy sm:text-[2rem]">{site.mission}</p>
-    <p class="mt-6 max-w-[68ch] text-lg leading-relaxed text-muted">{site.missionDetail}</p>
-    <div class="mt-14 grid gap-12 md:grid-cols-2">
-      {site.themes.map((t) => (
-        <div class="border-t-4 border-navy pt-5">
-          <h2 class="text-2xl leading-tight font-medium sm:text-3xl"><a class="hover:text-nucleus hover:underline hover:underline-offset-4" href={`/research#${t.id}`}>{t.title}</a></h2>
-          <p class="mt-4 leading-relaxed">{t.text}</p>
-        </div>
+  <Slider />
+  <section class="wrap intro" aria-label="About the lab"><p class="font-serif text-head">{site.intro}</p></section>
+  <section class="wrap areas" aria-labelledby="areas">
+    <h2 id="areas" class="section-title">Research areas</h2>
+    <ul class="areas-list mt-12">
+      {areas.map((a) => (
+        <li><a href={`/research/${a.id}/`} class="group block"><Icon name={a.id} class="h-auto w-48 text-head" /><h3 class="mt-7 text-2xl leading-tight group-hover:underline group-hover:decoration-accent group-hover:decoration-2 group-hover:underline-offset-6">{a.data.title}</h3><p class="mt-2.5 max-w-[34ch] text-quiet">{a.data.summary}</p></a></li>
       ))}
-    </div>
+    </ul>
   </section>
-
-  <section class="bg-mist py-16 sm:py-20">
-    <div class="wrap">
-      <div class="flex items-baseline justify-between gap-4"><h2 class="section-title">Latest news</h2><a class="link" href="/news">All news</a></div>
-      <div class="mt-8 grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:gap-14">
-        <a href={`/news/${lead.id}`} class="group block">
-          <Image src={lead.data.cover!} alt="" widths={[480, 900]} sizes="(min-width: 1024px) 32rem, 92vw" width={900} height={640} fit="cover" position="attention" class="aspect-[45/32] w-full object-cover" />
-          <time datetime={isoDate(lead.data.date)} class="mt-4 block font-mono text-[0.8rem] text-muted">{fmtDate(lead.data.date)}</time>
-          <h3 class="mt-1 text-2xl leading-tight group-hover:text-nucleus group-hover:underline group-hover:underline-offset-4">{lead.data.title}</h3>
-        </a>
-        <ul class="-mt-4">{rest.map((p) => <NewsRow post={p} thumb={false} />)}</ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap py-16 sm:py-20">
-    <div class="flex items-baseline justify-between gap-4"><h2 class="section-title">Recent papers</h2><a class="link" href="/publications">All publications</a></div>
-    <ul class="mt-4 divide-y divide-line">{pubs.map(({ entry }) => <PubItem pub={entry} people={all} />)}</ul>
-  </section>
-
-  {group?.data.cover && (
-    <section class="wrap grid items-center gap-8 pb-20 lg:grid-cols-[1.7fr_1fr] lg:gap-12">
-      <Image src={group.data.cover} alt="Chou Lab group photo" width={1600} widths={[640, 1100, 1600]} sizes="(min-width: 1024px) 44rem, 92vw" class="aspect-[3/2] w-full object-cover" />
-      <div>
-        <h2 class="section-title">Meet the team</h2>
-        <p class="mt-4 text-lg leading-relaxed text-muted">We are an interdisciplinary research group working at the interface of engineering, biology, materials chemistry, and computer science.</p>
-        <p class="mt-6 flex flex-wrap gap-x-6 gap-y-2"><a class="link" href="/people">See who we are</a><a class="link" href="/lab-life">Photos from lab life</a></p>
-      </div>
-    </section>
-  )}
+  <section class="border-t border-line" aria-labelledby="news"><div class="wrap py-16 sm:py-20">
+    <div class={head}><h2 id="news" class="section-title">Recent news</h2><a class="link" href="/news/">All news</a></div>
+    <ul class="mt-6 divide-y divide-line">{news.map((post) => <NewsRow post={post} />)}</ul>
+  </div></section>
+  <section class="border-t border-line" aria-labelledby="pubs"><div class="wrap py-16 sm:py-20">
+    <div class={head}><h2 id="pubs" class="section-title">Recent publications</h2><a class="link" href="/publications/">All publications</a></div>
+    <ul class="mt-4">{pubs.map((p) => <PubItem {...p} />)}</ul>
+    <p class="mt-2 text-sm text-quiet">‡ corresponding author</p>
+  </div></section>
 </Base>

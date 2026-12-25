@@ -1,4 +1,5 @@
 ---
+type: primary
 title: Fluorescence-tagged gold nanoparticles for rapidly characterizing the size-dependent biodistribution in tumor models
 authors:
 - Chou LYT

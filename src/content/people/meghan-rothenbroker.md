@@ -2,6 +2,7 @@
 name: Meghan Rothenbroker
 status: current
 role: PhD candidate
+start: Sep 2021
 photo: /src/assets/people/meghan-rothenbroker.jpg
 interests:
 - DNA nanotechnology

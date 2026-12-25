@@ -1,5 +1,6 @@
 ---
 title: David and Shana presenting their research at the TEPD NSERC CREATE symposium
+photoLimit: 600
 date: 2026-07-08
 categories:
 - news

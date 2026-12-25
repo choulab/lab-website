@@ -1,4 +1,5 @@
 ---
+type: primary
 title: Oligolysine-based coating protects DNA nanostructures from low-salt denaturation and nuclease degradation
 authors:
 - Ponnuswamy N

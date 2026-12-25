@@ -1,5 +1,5 @@
 ---
-title: Our review article has been published today in Advanced Drug Delivery Reviews
+title: "Congratulations to Shana, Amir, and Meghan on publication of their review on delivering nucleic-acid nanostructures in the body in [Advanced Drug Delivery Reviews](https://doi.org/10.1016/j.addr.2023.114898)"
 date: 2023-05-23
 categories:
 - news

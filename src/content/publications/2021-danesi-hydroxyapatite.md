@@ -1,4 +1,5 @@
 ---
+type: primary
 title: Peptide-Decorated DNA Nanostructures Promote Site-Specific Hydroxyapatite Growth
 authors:
 - Danesi AL

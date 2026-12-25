@@ -1,8 +1,9 @@
 ---
 name: Sachin Davis
 status: alumni
-role: MASc (2022)
-now: PhD candidate, UPenn Bioengineering
+degree: MASc
+end: "2022"
+now: "PhD candidate, UPenn Bioengineering"
 photo: /src/assets/people/sachin-davis.jpg
 interests:
 - RNA imaging

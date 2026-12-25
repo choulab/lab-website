@@ -1,39 +1,22 @@
 ---
-import { Image } from "astro:assets";
-import logo from "../assets/site/logo.png";
-import site from "../data/site.json";
-const items = [
-  ["Research", "/research"], ["Publications", "/publications"], ["People", "/people"],
-  ["News", "/news"], ["Lab life", "/lab-life"], ["Resources", "/resources"], ["Join us", "/join"],
-];
-const here = Astro.url.pathname.replace(/\/$/, "") || "/";
-const active = (href: string) => here === href || here.startsWith(href + "/");
+import Mark from "./Mark.astro";
+import pages from "../data/pages.json";
+const path = Astro.url.pathname;
 ---
-<header class="sticky top-0 z-40 border-b border-line bg-paper">
-  <nav class="wrap flex h-18 items-center justify-between" aria-label="Main">
-    <a href="/" class="flex items-center gap-3">
-      <Image src={logo} alt="" width={88} height={88} class="size-11 dark:brightness-0 dark:invert" loading="eager" />
-      <span class="font-serif text-2xl font-medium tracking-tight text-navy">{site.name}</span>
-    </a>
-    <button id="menu-btn" type="button" class="-mr-2 p-2 lg:hidden" aria-controls="menu" aria-expanded="false">
-      <span class="sr-only">Menu</span>
-      <svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" /></svg>
-    </button>
-    <ul id="menu" class="absolute inset-x-0 top-full hidden border-b border-line bg-paper px-5 py-3 data-open:block sm:px-8 lg:static lg:flex lg:gap-7 lg:border-0 lg:p-0">
-      {items.map(([label, href]) => (
-        <li>
-          <a href={href} aria-current={active(href) ? "page" : undefined}
-            class:list={["block py-2.5 text-[0.97rem] font-medium lg:border-b-2 lg:py-1", active(href) ? "text-navy lg:border-signal" : "text-muted hover:text-navy lg:border-transparent"]}>{label}</a>
-        </li>
+<header class="sticky top-0 z-40 border-b border-line bg-page"><nav class="wrap flex h-18 items-center gap-2" aria-label="Main"><a href="/" class="mr-auto flex items-center gap-3 text-mark"><Mark class="size-10" /><span class="font-serif text-[1.6rem] leading-none text-head">Chou Lab</span></a><ul id="menu" class="absolute inset-x-0 top-full hidden border-b border-line bg-page px-5 py-3 data-open:block sm:px-8 lg:static lg:flex lg:gap-7 lg:border-0 lg:p-0">
+      {pages.map(([label, href]) => (
+        <li><a href={href} aria-current={path.startsWith(href) ? "page" : undefined} class="block py-2.5 hover:text-link hover:underline hover:decoration-accent hover:underline-offset-8 aria-[current=page]:underline aria-[current=page]:decoration-accent aria-[current=page]:underline-offset-8">{label}</a></li>
       ))}
-    </ul>
-  </nav>
-</header>
-<script>
-  const btn = document.getElementById("menu-btn");
-  const menu = document.getElementById("menu");
-  btn?.addEventListener("click", () => {
-    const open = menu!.toggleAttribute("data-open");
-    btn.setAttribute("aria-expanded", String(open));
-  });
+    </ul><button id="theme" type="button" class="grid size-11 place-items-center lg:ml-4 lg:-mr-2.5" aria-label="Switch between light and dark mode"><svg class="size-5.5 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.200 8.200 0 0 1 9.500 4a8.200 8.200 0 1 0 10.500 10.500Z"></path></svg><svg class="hidden size-5.5 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600 7 7M17 17l1.400 1.400M5.600 18.400 7 17M17 7l1.400-1.400"></path></svg></button><button id="menu-btn" type="button" class="-mr-2.5 grid size-11 place-items-center lg:hidden" aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="size-6.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"></path></svg></button></nav></header>
+<script is:inline>
+  {
+    const root = document.documentElement, $ = (id) => document.getElementById(id);
+    $("theme").addEventListener("click", () => {
+      root.dataset.mode = root.dataset.mode === "dark" ? "light" : "dark";
+      try { localStorage.setItem("mode", root.dataset.mode); } catch {}
+    });
+    $("menu-btn").addEventListener("click", (e) => {
+      e.currentTarget.setAttribute("aria-expanded", String($("menu").toggleAttribute("data-open")));
+    });
+  }
 </script>

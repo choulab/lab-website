@@ -1,4 +1,5 @@
 ---
+type: editorial
 title: Design Verification as Foundation for Advancing DNA Nanotechnology Applications
 authors:
 - Chou LYT

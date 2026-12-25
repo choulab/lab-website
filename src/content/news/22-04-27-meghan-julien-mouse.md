@@ -1,5 +1,6 @@
 ---
 title: Getting lab's first in vivo experiments underway!
+crop: centre
 date: 2022-04-07
 categories:
 - lab-life

@@ -2,6 +2,7 @@
 name: Shruti Anand
 status: current
 role: PhD student
+start: Sep 2026
 photo: /src/assets/people/shruti-anand.jpeg
 interests:
 - Biomaterials

@@ -1,5 +1,7 @@
 ---
 title: 2026 Chou Lab summer retreat
+crop: centre
+photoLimit: 600
 date: 2026-08-27
 categories:
 - lab-life

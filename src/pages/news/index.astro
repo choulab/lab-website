@@ -1,35 +1,6 @@
 ---
-import Base from "../../layouts/Base.astro";
-import PageTitle from "../../components/PageTitle.astro";
-import NewsRow from "../../components/NewsRow.astro";
-import { getNews, groupByYear } from "../../lib/content";
-const posts = await getNews();
-const years = groupByYear(posts, (p) => p.data.date);
-const chip = "border border-navy px-4 py-1.5 font-medium text-navy hover:bg-paper aria-pressed:bg-navy aria-pressed:text-paper";
+import NewsYear from "../../components/NewsYear.astro";
+import { getNewsYears } from "../../lib/content";
+const [latest] = await getNewsYears();
 ---
-<Base title="News" description="News from the Chou Lab at the University of Toronto.">
-  <PageTitle title="News">
-    <div class="mt-6 flex flex-wrap gap-2" id="filters" role="group" aria-label="Show">
-      <button type="button" class={chip} data-show="all" aria-pressed="true">Everything</button>
-      <button type="button" class={chip} data-show="news" aria-pressed="false">Research and awards</button>
-      <button type="button" class={chip} data-show="lab-life" aria-pressed="false">Lab life</button>
-    </div>
-  </PageTitle>
-  <div class="wrap py-6">
-    {years.map(([year, list]) => (
-      <section data-year class="grid gap-x-10 py-6 lg:grid-cols-[7rem_1fr]">
-        <h2 class="text-3xl text-navy lg:pt-3">{year}</h2>
-        <ul>{list.map((p) => <NewsRow post={p} />)}</ul>
-      </section>
-    ))}
-  </div>
-</Base>
-<script>
-  const btns = [...document.querySelectorAll<HTMLButtonElement>("[data-show]")];
-  btns.forEach((b) => b.addEventListener("click", () => {
-    btns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-    const c = b.dataset.show!;
-    document.querySelectorAll<HTMLElement>("[data-cats]").forEach((li) => (li.hidden = c !== "all" && !li.dataset.cats!.split(" ").includes(c)));
-    document.querySelectorAll<HTMLElement>("[data-year]").forEach((y) => (y.hidden = !y.querySelector("[data-cats]:not([hidden])")));
-  }));
-</script>
+<NewsYear year={latest} />

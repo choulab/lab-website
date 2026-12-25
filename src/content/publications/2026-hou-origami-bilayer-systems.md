@@ -1,4 +1,5 @@
 ---
+type: primary
 title: DNA origami-bilayer systems for dissecting the nanoscale antigen landscape in B cell immune synapse formation
 authors:
 - Hou Y

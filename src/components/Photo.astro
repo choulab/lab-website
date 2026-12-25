@@ -1,0 +1,12 @@
+---
+// A cropped photo that opens in the lightbox when clicked.
+import { Image, getImage } from "astro:assets";
+import { plain, type Post } from "../lib/content";
+interface Props { post: Post; width: number; height: number; widths?: number[]; sizes?: string; class?: string; imgClass: string }
+const { post, width, height, widths, sizes, class: cls = "", imgClass } = Astro.props;
+const { cover, crop, photoLimit, title } = post.data;
+const scale = Math.min(1, photoLimit / Math.max(cover!.width, cover!.height));
+const full = await getImage({ src: cover!, width: Math.round(cover!.width * scale), format: "webp", quality: photoLimit > 600 ? 76 : 72 });
+const caption = plain(title);
+---
+<button type="button" class:list={["zoom", cls]} data-full={full.src} data-w={full.attributes.width} data-h={full.attributes.height} data-cap={caption} aria-label={`Enlarge photo: ${caption}`}><Image src={cover!} width={width} height={height} widths={widths} sizes={sizes} fit="cover" position={crop} alt="" class={imgClass} /></button>

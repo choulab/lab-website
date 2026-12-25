@@ -2,45 +2,44 @@
 import Base from "../layouts/Base.astro";
 import PageTitle from "../components/PageTitle.astro";
 import PubItem from "../components/PubItem.astro";
-import { getPeople, getPublications } from "../lib/content";
+import site from "../data/site.json";
+import { getPublications, yearOf } from "../lib/content";
 const pubs = await getPublications();
-const { all } = await getPeople();
-// Papers before this date were published before the lab's own first paper.
-const LAB = new Date("2021-01-01");
-const groups = [
-  ["Chou Lab, University of Toronto", pubs.filter((p) => p.entry.data.date >= LAB)],
-  ["Before University of Toronto", pubs.filter((p) => p.entry.data.date < LAB)],
-] as const;
+const years = [...new Set(pubs.map((p) => yearOf(p.entry.data.date)))];
+const types = [["", "All"], ["primary", "Primary Research"], ["review", "Review"], ["editorial", "Editorial"], ["preprint", "Preprint"]];
 ---
-<Base title="Publications" description="Publications from the Chou Lab at the University of Toronto.">
-  <PageTitle title="Publications">
-    <label class="mt-6 block max-w-md">
-      <span class="text-muted">Search by title, author or journal</span>
-      <input id="q" type="search" autocomplete="off" class="mt-1.5 block w-full border border-muted bg-paper px-4 py-2.5" />
-    </label>
-  </PageTitle>
-  <div class="wrap py-10">
-    <p class="text-muted"><sup>*</sup> co-first authors &nbsp; <sup>‡</sup> corresponding author</p>
-    {groups.map(([title, list]) => (
-      <section data-group class="mt-10">
-        <h2 class="border-b-4 border-navy pb-3 text-2xl font-medium sm:text-3xl">{title}</h2>
-        <ol class="divide-y divide-line">{list.map(({ entry, number }) => <PubItem pub={entry} people={all} number={number} />)}</ol>
-      </section>
-    ))}
-    <p id="none" class="py-10 text-lg" hidden>No papers match that search. Try a surname or one word from the title.</p>
+<Base title="Publications">
+  <div class="wrap pt-10 pb-20 sm:pt-14 sm:pb-24">
+    <PageTitle title="Publications"><a class="link" href={site.scholar} target="_blank" rel="noopener">Google Scholar<span class="sr-only"> (opens in a new tab)</span></a></PageTitle>
+    <div id="filters" class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 border-y border-line py-3">
+      <div class="flex flex-wrap gap-x-5" role="group" aria-label="Type">
+        {types.map(([t, label]) => <button type="button" data-t={t} aria-pressed={t === "" ? "true" : "false"} class="min-h-11 text-quiet decoration-accent decoration-2 underline-offset-6 hover:text-ink aria-pressed:text-ink aria-pressed:underline">{label}</button>)}
+      </div>
+      <label class="flex items-center gap-3 sm:ml-auto"><span class="text-quiet">Year</span><select id="year" class="min-h-11 border border-line bg-page px-3 text-ink"><option value="">All</option>{years.map((y) => <option>{y}</option>)}</select></label>
+    </div>
+    <div id="pubs" class="mt-6">
+      {years.map((y) => (
+        <section class="mb-5 md:grid md:grid-cols-[6.5rem_minmax(0,1fr)]"><h2 class="pt-2 text-2xl leading-none md:pt-3">{y}</h2><ul>{pubs.filter((p) => yearOf(p.entry.data.date) === y).map((p) => <PubItem {...p} />)}</ul></section>
+      ))}
+    </div>
+    <p id="none" class="py-10" hidden>No papers match both filters. <button type="button" id="clear" class="link">Show all papers</button></p>
+    <p id="count" class="sr-only" aria-live="polite"></p>
+    <p class="mt-4 text-sm text-quiet">* equal contribution &nbsp; ‡ corresponding author</p>
+    <script is:inline>
+      {
+        const $ = (id) => document.getElementById(id), tabs = [...document.querySelectorAll("[data-t]")], items = [...$("pubs").querySelectorAll("li")];
+        let type = "";
+        const show = () => {
+          let n = 0;
+          for (const li of items) { li.hidden = (type && li.dataset.type !== type) || ($("year").value && li.dataset.year !== $("year").value); if (!li.hidden) n++; }
+          for (const s of $("pubs").children) s.hidden = !s.querySelector("li:not([hidden])");
+          tabs.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.t === type)));
+          $("none").hidden = n > 0; $("count").textContent = `${n} papers shown`;
+        };
+        tabs.forEach((b) => b.addEventListener("click", () => { type = b.dataset.t; show(); }));
+        $("year").addEventListener("change", show);
+        $("clear").addEventListener("click", () => { type = ""; $("year").value = ""; show(); });
+      }
+    </script>
   </div>
 </Base>
-<script>
-  const q = document.getElementById("q") as HTMLInputElement;
-  const fold = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/ø/g, "o");
-  const pubs = [...document.querySelectorAll<HTMLElement>(".pub")].map((el) => ({ el, text: fold(el.dataset.search!) }));
-  const run = () => {
-    const words = fold(q.value).split(/\s+/).filter(Boolean);
-    let n = 0;
-    for (const p of pubs) { const ok = words.every((w) => p.text.includes(w)); p.el.hidden = !ok; if (ok) n++; }
-    document.querySelectorAll<HTMLElement>("[data-group]").forEach((g) => (g.hidden = !g.querySelector(".pub:not([hidden])")));
-    document.getElementById("none")!.hidden = n > 0;
-  };
-  q.addEventListener("input", run);
-  if (q.value) run();
-</script>

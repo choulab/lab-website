@@ -1,5 +1,6 @@
 ---
 title: Chou lab members presenting at the annual ToBE departmental symposium
+crop: centre
 date: 2024-05-10
 categories:
 - news

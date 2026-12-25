@@ -1,4 +1,5 @@
 ---
+type: primary
 title: DNA assembly of nanoparticle superstructures for controlled biological delivery and elimination
 authors:
 - Chou LYT

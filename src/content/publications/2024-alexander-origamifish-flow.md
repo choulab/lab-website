@@ -1,4 +1,5 @@
 ---
+type: primary
 title: High-Throughput, Label-Free Detection of DNA Origami in Single-Cell Suspensions Using origamiFISH-Flow
 authors:
 - Alexander S

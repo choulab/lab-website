@@ -1,4 +1,5 @@
 ---
+type: primary
 title: A strategy to assemble nanoparticles with polymers for mitigating cytotoxicity and enabling size tuning
 authors:
 - Chou LYT

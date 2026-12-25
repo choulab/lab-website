@@ -1,7 +1,7 @@
 ---
 name: Ryan Lee
 status: alumni
-role: PhD candidate (2026)
+end: "2026"
 photo: /src/assets/people/ryan-lee.jpg
 interests:
 - DNA nanotechnology

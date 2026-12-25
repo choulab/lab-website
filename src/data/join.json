@@ -1,0 +1,51 @@
+{
+  "openings": {
+    "intro": [
+      "We are always looking for highly creative and driven people to join us. We strive to create a collaborative and supportive environment for research & innovation. We embrace transparency, sharing, communication, and collaboration. If you have any questions about our work or you are interested in joining us, please feel free to get in touch with us!",
+      "Science is hard, but it should also be really fun. You could be doing many different things in life, and you chose science, so we are here to make sure that choice is as rewarding as can be (and it will be!). To do that, we work together to create a lab environment that is supportive, collaborative, and dynamic, and ensure that all of its team members are driven, curious, passionate, and participatory. In addition to scientific excellence, our goal is to make every one of our team members become the best version of themselves through this training experience."
+    ],
+    "items": [
+      {
+        "title": "Position title to add",
+        "kind": "Postdoctoral fellow",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+      },
+      {
+        "title": "Position title to add",
+        "kind": "PhD student",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+      }
+    ]
+  },
+  "undergraduate": {
+    "intro": [
+      "We offer a limited number of fully-funded summer internship positions each year. Our lab can also sponsor undergraduate design competitions and thesis projects."
+    ],
+    "items": [
+      {
+        "title": "Project title to add",
+        "kind": "Thesis project",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris."
+      },
+      {
+        "title": "Project title to add",
+        "kind": "Summer internship",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris."
+      }
+    ]
+  },
+  "apply": [
+    {
+      "title": "Postdocs",
+      "text": "Prospective postdoctoral scholars should send Leo an email and discuss your research interests (include your CV and contact details of three references). It would be great if you can suggest potential topics you are interested in working on. You're certainly not bound by this, it is merely a starting point of conversation."
+    },
+    {
+      "title": "Graduate students",
+      "text": "We are always looking for highly motivated students with a passion for engineering biology and developing new biomedical technologies to join our mission-driven and dynamic work environment. Prospective students should send Leo an email to introduce yourself, what your interests are, along with your up-to-date CV and transcript."
+    },
+    {
+      "title": "Undergraduate students",
+      "text": "We offer a limited number of fully-funded summer internship positions each year. Our lab can also sponsor undergraduate design competitions and thesis projects. Interested individuals are advised to email Leo early in the year to introduce yourself, your interests, along with your CV and transcript."
+    }
+  ]
+}

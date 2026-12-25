@@ -2,6 +2,7 @@
 name: Caroline Switkowski
 status: current
 role: PhD student
+start: Sep 2026
 note: Co-supervised with Dr. Kim Tsoi
 photo: /src/assets/people/caroline-switkowski.jpg
 interests:

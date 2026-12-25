@@ -1,5 +1,5 @@
 ---
-title: Our DNA origami immune complexes article has been published online today in ACS Nano
+title: "Congratulations to Travis and Shana on publication of their research article on shaping immune complexes with antigen-patterned DNA origami in [ACS Nano](https://doi.org/10.1021/acsnano.4c11183)"
 date: 2025-01-06
 categories:
 - news

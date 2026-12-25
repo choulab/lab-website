@@ -4,40 +4,49 @@ export type Person = CollectionEntry<"people">;
 export type Publication = CollectionEntry<"publications">;
 export type Post = CollectionEntry<"news">;
 
-// Dates are stored as calendar days, so format them in UTC or they can slip a day.
+// Dates are calendar days, so format them in UTC or they can slip a day.
 export const fmtDate = (d: Date) =>
-  d.toLocaleDateString("en-CA", { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" });
+  d.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" });
 export const isoDate = (d: Date) => d.toISOString().slice(0, 10);
 export const yearOf = (d: Date) => d.getUTCFullYear();
 
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+export const newTab = '<span class="sr-only"> (opens in a new tab)</span>';
+
+/** Turns [label](https://...) and *italics* in a line of text into HTML. */
+export const inline = (s: string) =>
+  esc(s)
+    .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, `<a class="link" href="$2" target="_blank" rel="noopener">$1${newTab}</a>`)
+    .replace(/\*([^*]+)\*/g, "<em>$1</em>");
+/** The same line without its links. */
+export const plain = (s: string) => s.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*([^*]+)\*/g, "$1");
+
 export async function getNews() {
-  const posts = await getCollection("news");
-  return posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime() || b.id.localeCompare(a.id));
+  return (await getCollection("news")).sort(
+    (a, b) => b.data.date.getTime() - a.data.date.getTime() || b.id.localeCompare(a.id),
+  );
 }
+
+export async function getNewsYears() {
+  const posts = await getNews();
+  return [...new Set(posts.map((p) => yearOf(p.data.date)))];
+}
+
+const endYear = (p: Person) => Number(p.data.end?.slice(-4) ?? 0);
 
 export async function getPeople() {
   const all = (await getCollection("people")).sort((a, b) => a.data.name.localeCompare(b.data.name));
   return {
     pi: all.find((p) => p.data.pi)!,
     members: all.filter((p) => p.data.status === "current" && !p.data.pi),
-    alumni: all.filter((p) => p.data.status === "alumni"),
-    all,
+    alumni: all.filter((p) => p.data.status === "alumni").sort((a, b) => endYear(b) - endYear(a)),
   };
 }
 
-/** Published papers, newest first, each with its number in the full list. */
+/** Papers, newest first, each with its number in the full list. */
 export async function getPublications() {
-  const pubs = (await getCollection("publications", (p) => !p.data.draft)).sort(
-    (a, b) => b.data.date.getTime() - a.data.date.getTime(),
-  );
+  const pubs = (await getCollection("publications")).sort((a, b) => b.data.date.getTime() - a.data.date.getTime() || a.id.localeCompare(b.id));
   return pubs.map((entry, i) => ({ entry, number: pubs.length - i }));
 }
 
-export function groupByYear<T>(items: T[], date: (t: T) => Date) {
-  const years = new Map<number, T[]>();
-  for (const it of items) {
-    const y = yearOf(date(it));
-    years.set(y, [...(years.get(y) ?? []), it]);
-  }
-  return [...years.entries()].sort((a, b) => b[0] - a[0]);
-}
+export const getAreas = async () => (await getCollection("research")).sort((a, b) => a.data.order - b.data.order);

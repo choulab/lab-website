@@ -2,6 +2,7 @@
 name: Carolyn Lee
 status: current
 role: MASc Student
+start: Sep 2026
 photo: /src/assets/people/carolyn-lee.jpg
 interests:
 - Synthetic biology

@@ -1,0 +1,22 @@
+[
+  {
+    "heading": "Protocols",
+    "items": [
+      {
+        "title": "origamiFISH",
+        "icon": "origamifish",
+        "text": "origamiFISH shows where DNA origami nanostructures go inside cells and tissues, down to single particles and without attaching a dye to them. Its probes bind the DNA scaffold that different origami designs share, so the same method works across shapes.",
+        "links": [
+          {
+            "label": "Protocol for cell culture",
+            "href": "https://www.protocols.io/view/origamifish-cell-culture-kxygx33pwg8j/v1"
+          },
+          {
+            "label": "Paper in *Nature Nanotechnology*",
+            "href": "https://doi.org/10.1038/s41565-023-01449-5"
+          }
+        ]
+      }
+    ]
+  }
+]

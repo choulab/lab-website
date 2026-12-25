@@ -1,8 +1,9 @@
 ---
 name: Abdulmateen Aderinto
 status: alumni
-role: MASc (2022)
-now: Associate Scientist, Vital Bio
+degree: MASc
+end: "Jan 2022"
+now: "Associate Scientist, Vital Bio"
 photo: /src/assets/people/abdulmateen-aderinto.jpg
 education:
 - degree: MASc in Biomedical Engineering

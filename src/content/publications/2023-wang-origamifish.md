@@ -1,4 +1,5 @@
 ---
+type: primary
 title: Universal, label-free, single-molecule visualization of DNA origami nanodevices across biological samples using origamiFISH
 authors:
 - Wang WX

@@ -1,5 +1,5 @@
 ---
-title: Our article on rewireable DNA computing building blocks has been published online today in JACS
+title: "Congratulations to Ryan and co-authors on publication of their research article on rewireable building blocks for DNA computing in [JACS](https://doi.org/10.1021/jacs.4c07221)"
 date: 2024-09-10
 categories:
 - news

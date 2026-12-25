@@ -1,4 +1,5 @@
 ---
+type: primary
 title: Engineering the Structure and Properties of DNA-Nanoparticle Superstructures Using Polyvalent Counterions
 authors:
 - Chou LYT

@@ -1,5 +1,5 @@
 ---
-title: Leo at the Molecular Programming Decadal Flightplan workshop in Seattle
+title: "Leo at the [Molecular Programming Decadal Flightplan](https://www.mpflightplan.com/) workshop in Seattle"
 date: 2025-07-23
 categories:
 - news

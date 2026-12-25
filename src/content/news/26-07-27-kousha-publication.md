@@ -1,5 +1,5 @@
 ---
-title: Kousha, Eric, and David's review paper on in vivo translation of DNA origami now published in Trends in Biotechnology. Congrats team!
+title: "Congratulations to Kousha, Eric, David, and Kim Tsoi on publication of their review on in vivo translation of DNA origami in [Trends in Biotechnology](https://doi.org/10.1016/j.tibtech.2026.07.002)"
 date: 2026-07-27
 categories:
 - news

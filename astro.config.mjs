@@ -24,6 +24,7 @@ const dropUnusedOriginals = {
 
 export default defineConfig({
   site: "https://choulab.org",
+  trailingSlash: "always",
   integrations: [sitemap(), dropUnusedOriginals],
   vite: { plugins: [tailwindcss()] },
 });

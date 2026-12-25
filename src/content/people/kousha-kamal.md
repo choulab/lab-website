@@ -2,6 +2,7 @@
 name: Kousha Kamal
 status: current
 role: PhD candidate
+start: Sep 2022
 note: Co-supervised with Dr. Kim Tsoi
 photo: /src/assets/people/kousha-kamal.jpg
 interests:

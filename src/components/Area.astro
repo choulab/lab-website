@@ -1,0 +1,33 @@
+---
+import { Image } from "astro:assets";
+import { getCollection, render, type CollectionEntry } from "astro:content";
+import Panel from "../layouts/Panel.astro";
+import Icon from "./Icon.astro";
+import { getAreas } from "../lib/content";
+interface Props { area: CollectionEntry<"research"> }
+const { area } = Astro.props;
+const links = (await getAreas()).map((a) => [a.data.title, `/research/${a.id}/`] as [string, string]);
+const { Content } = await render(area);
+const projects = await Promise.all(
+  (await getCollection("projects", (p) => p.data.area.id === area.id))
+    .sort((a, b) => a.data.order - b.data.order)
+    .map(async (p) => ({ ...p, Text: (await render(p)).Content })),
+);
+const here = `/research/${area.id}/`;
+---
+<Panel heading="Research" title={area.data.title} links={links} current={here} canonical={here}>
+  <h1 class="text-3xl leading-tight sm:text-4xl">{area.data.title}</h1>
+  <div class="prose mt-5 measure text-lg"><Content /></div>
+  {projects.map(({ id, data, Text }) => (
+    <section class="project border-t border-line" aria-labelledby={id}>
+      <h2 id={id} class="text-2xl sm:text-[1.8rem]">{data.title}</h2>
+      <div class="prose mt-4 measure"><Icon name={id} class="art text-head" /><Text /></div>
+      {data.figure && (
+        <figure class="mt-8">
+          <Image src={data.figure} width={1200} widths={[600, 1200]} sizes="38rem" alt={`Figure for ${data.title}`} class="h-auto w-full bg-white" />
+          {data.caption && <figcaption class="mt-3 measure text-[0.95rem] text-quiet">{data.caption}</figcaption>}
+        </figure>
+      )}
+    </section>
+  ))}
+</Panel>

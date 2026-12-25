@@ -1,4 +1,5 @@
 ---
+type: primary
 title: PEG-Grafted Oligolysines Stabilize DNA Origami While Enhancing Receptor-Specific Cell Binding
 authors:
 - Moghadam MG

@@ -1,8 +1,9 @@
 ---
 name: Travis Douglas
 status: alumni
-role: PhD (2025)
-now: Market Development Manager, Siemens Healthineers
+degree: PhD
+end: "2025"
+now: "Market Development Manager, Siemens Healthineers"
 photo: /src/assets/people/travis-douglas.jpg
 interests:
 - RNA therapeutics

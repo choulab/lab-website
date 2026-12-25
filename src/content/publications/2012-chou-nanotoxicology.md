@@ -1,4 +1,5 @@
 ---
+type: editorial
 title: 'Nanotoxicology: No signs of illness'
 authors:
 - Chou LYT

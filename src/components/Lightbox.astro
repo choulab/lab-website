@@ -1,0 +1,11 @@
+<!-- Opens the full photo when a visitor clicks a .zoom button (see Photo.astro). -->
+<dialog id="lb" aria-label="Photo"><figure><img alt=""><figcaption></figcaption></figure><button type="button" data-lb="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button><button type="button" data-lb="prev" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-lb="next" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></dialog>
+<script is:inline>{
+const lb=document.getElementById("lb"),pic=lb.querySelector("img"),cap=lb.querySelector("figcaption");let set=[],at=0;
+const draw=()=>{const d=set[at].dataset;pic.removeAttribute("src");pic.width=d.w;pic.height=d.h;pic.style.setProperty("--r",d.w/d.h);pic.style.setProperty("--w",d.w+"px");pic.alt=d.cap;pic.src=d.full;cap.textContent=d.cap;lb.classList.toggle("one",set.length<2)};
+const step=n=>{at=(at+n+set.length)%set.length;draw()};
+document.addEventListener("click",e=>{const b=e.target.closest(".zoom");if(!b)return;set=[...b.closest("ul").querySelectorAll(".zoom")];at=set.indexOf(b);draw();lb.showModal()});
+lb.addEventListener("click",e=>{const a=e.target.closest("[data-lb]")?.dataset.lb;if(a==="prev")step(-1);else if(a==="next")step(1);else if(a==="close"||e.target!==pic&&e.target!==cap)lb.close()});
+lb.addEventListener("keydown",e=>{const n={ArrowLeft:-1,ArrowRight:1}[e.key];if(n&&set.length>1){e.preventDefault();step(n)}});
+lb.addEventListener("close",()=>pic.removeAttribute("src"));
+}</script>

@@ -1,5 +1,5 @@
 ---
-title: Leo receives the Ontario Early Researcher Award for work on biomedical applications of DNA nanotechnology
+title: "Leo receives the [Ontario Early Researcher Award](https://www.ontario.ca/page/early-researcher-awards) for work on biomedical applications of DNA nanotechnology ([press release](https://news.ontario.ca/en/release/1005840/ontario-driving-homegrown-innovation-in-key-sectors))"
 date: 2025-05-05
 categories:
 - news

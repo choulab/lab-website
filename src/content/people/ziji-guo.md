@@ -2,6 +2,7 @@
 name: Ziji (David) Guo
 status: current
 role: PhD candidate
+start: Aug 2025
 photo: /src/assets/people/ziji-guo.jpg
 interests:
 - DNA origami

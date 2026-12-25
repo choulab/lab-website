@@ -1,5 +1,6 @@
 ---
 title: Annual group photo and Ziji (David) Guo joins the lab. Welcome!
+crop: centre
 date: 2025-08-28
 categories:
 - lab-life

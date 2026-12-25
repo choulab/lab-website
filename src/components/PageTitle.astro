@@ -1,11 +1,4 @@
 ---
-interface Props { title: string; lead?: string }
-const { title, lead } = Astro.props;
+interface Props { title: string }
 ---
-<header class="border-b border-line bg-mist">
-  <div class="wrap py-12 sm:py-16">
-    <h1 class="text-4xl font-medium tracking-tight text-navy sm:text-5xl">{title}</h1>
-    {lead && <p class="mt-4 max-w-[60ch] text-lg text-muted">{lead}</p>}
-    <slot />
-  </div>
-</header>
+<div class="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3"><h1 class="text-4xl sm:text-[2.75rem]">{Astro.props.title}</h1><slot /></div>

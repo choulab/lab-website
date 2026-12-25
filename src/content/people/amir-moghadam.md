@@ -2,6 +2,7 @@
 name: Amir G. Moghadam
 status: current
 role: PhD candidate
+start: Sep 2022
 photo: /src/assets/people/amir-moghadam.jpg
 interests:
 - DNA Nanotechnology
@@ -17,6 +18,7 @@ links:
   scholar: https://scholar.google.ca/citations?user=IIj8XQ0AAAAJ&hl=en
 citedAs:
 - Moghadam MG
+- Moghaddam MG
 ---
 
 Amir is a Direct-Entry PhD student at the Institute of Biomedical Engineering at the University of Toronto. His current research interests are DNA nanotechnology, cancer immunotherapies, and molecular engineering.

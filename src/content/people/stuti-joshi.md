@@ -1,8 +1,9 @@
 ---
 name: Stuti Joshi
 status: alumni
-role: MASc (2022)
-now: Applications Scientist, PacBio
+degree: MASc
+end: "2022"
+now: "Applications Scientist, PacBio"
 photo: /src/assets/people/stuti-joshi.jpg
 education:
 - degree: BSc in Molecular Biology

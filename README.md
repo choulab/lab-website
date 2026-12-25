@@ -13,15 +13,20 @@ The source for [choulab.org](https://choulab.org). Built with [Astro](https://as
 | News and lab photos | `src/content/news/`, with photos in `src/assets/news/<post>/` |
 | People | `src/content/people/`, with portraits in `src/assets/people/` |
 | Publications | `src/content/publications/` |
-| Research projects | `src/content/research/` |
-| Mission, Join us, Resources, address | `src/data/site.json` |
+| Research areas | `src/content/research/`, with icons in `src/assets/icons/<area>.svg` |
+| Research projects | `src/content/projects/`, with icons in `src/assets/icons/<project>.svg` |
+| Join Us | `src/data/join.json` |
+| Resources | `src/data/resources.json` |
+| Home page sentence, email, phone | `src/data/site.json` |
+| Slides at the top of the home page | `src/components/Slider.astro`, with images in `src/assets/site/` |
 | Colours and fonts | `src/styles/global.css` |
 
-- A post tagged `news` appears on the home page. A post tagged `lab-life` with a cover photo appears on Lab life. Use both if both apply.
-- When someone graduates, change `status` to `alumni`, set `role` to their degree and year, and put their new job in `now`.
-- `citedAs` is how a person appears in author lists (such as `Tseng CY`). It links papers to people.
-- `draft: true` hides a publication.
-- To change the group photo on the home page, set `groupPhoto` in `site.json` to the file name of a news post.
+- A news post is a headline, a date and one photo. Links go inside the headline: `Leo wins the [McCharles Prize](https://...)`.
+- A post tagged `news` appears on the home page while it is recent. A post tagged `lab-life` with a photo appears on the Team page. Every post appears on the page for its year.
+- For a photo that shows unpublished data, such as a poster, set `photoLimit: 600` so that the enlarged version stays small.
+- When someone graduates, change `status` to `alumni` and fill in `degree`, `end` and `now`. They move to the alumni table, and links to their old page go to Team once you add them at the top of `public/_redirects`.
+- `citedAs` lists every spelling of a person's name in author lists (such as `Tseng CY`). It links papers to people.
+- When a preprint is published, edit its file: change `type`, `journal`, `citation`, `date` and `doi`, and put the preprint's address in `preprint`.
 
 If a file has a mistake, such as a missing photo or a bad date, the build stops with a message and the live site stays as it was.
 
@@ -35,6 +40,10 @@ npm run dev
 ```
 
 Then open http://localhost:4321.
+
+## Preview on claude.ai
+
+`npm run preview:claude` builds the site and packs it into `preview/`, the single-page form used for the preview on claude.ai. The preview does not update by itself: someone has to run this and publish the folder.
 
 ## Credits
 
