@@ -1,0 +1,34 @@
+---
+import Base from "../layouts/Base.astro";
+import Slider from "../components/Slider.astro";
+import Icon from "../components/Icon.astro";
+import NewsRow from "../components/NewsRow.astro";
+import PubItem from "../components/PubItem.astro";
+import site from "../data/site.json";
+import { getAreas, getNews, getPublications } from "../lib/content";
+const areas = await getAreas();
+const news = (await getNews()).filter((p) => p.data.categories.includes("news")).slice(0, 4);
+const pubs = (await getPublications()).slice(0, 4);
+const head = "flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2";
+---
+<Base>
+  <Slider />
+  <section class="wrap intro" aria-label="About the lab"><p class="font-serif text-head">{site.intro}</p></section>
+  <section class="wrap areas" aria-labelledby="areas">
+    <h2 id="areas" class="section-title">Research areas</h2>
+    <ul class="areas-list mt-12">
+      {areas.map((a) => (
+        <li><a href={`/research/${a.id}/`} class="group block"><Icon name={a.id} class="h-auto w-48 text-head" /><h3 class="mt-7 text-2xl leading-tight group-hover:underline group-hover:decoration-accent group-hover:decoration-2 group-hover:underline-offset-6">{a.data.title}</h3><p class="mt-2.5 max-w-[34ch] text-quiet">{a.data.summary}</p></a></li>
+      ))}
+    </ul>
+  </section>
+  <section class="border-t border-line" aria-labelledby="news"><div class="wrap py-16 sm:py-20">
+    <div class={head}><h2 id="news" class="section-title">Recent news</h2><a class="link" href="/news/">All news</a></div>
+    <ul class="mt-6 divide-y divide-line">{news.map((post) => <NewsRow post={post} />)}</ul>
+  </div></section>
+  <section class="border-t border-line" aria-labelledby="pubs"><div class="wrap py-16 sm:py-20">
+    <div class={head}><h2 id="pubs" class="section-title">Recent publications</h2><a class="link" href="/publications/">All publications</a></div>
+    <ul class="mt-4">{pubs.map((p) => <PubItem {...p} />)}</ul>
+    <p class="mt-2 text-sm text-quiet">‡ corresponding author</p>
+  </div></section>
+</Base>

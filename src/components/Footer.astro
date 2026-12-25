@@ -1,0 +1,11 @@
+---
+import { Image } from "astro:assets";
+import Mark from "./Mark.astro";
+import blue from "../assets/site/bme-blue.png";
+import white from "../assets/site/bme-white.png";
+import pages from "../data/pages.json";
+import site from "../data/site.json";
+---
+<footer class="border-t border-line bg-band"><div class="wrap grid gap-9 py-9 md:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)_minmax(0,1.1fr)]"><div class="flex flex-col items-start gap-5"><a href="/" class="flex items-center gap-3 text-mark"><Mark class="size-11" /><span class="font-serif text-2xl leading-none text-head">Chou Lab</span></a><a href="https://bme.utoronto.ca" class="block w-full max-w-84"><Image src={blue} width={1008} format="png" alt="Institute of Biomedical Engineering, University of Toronto" class="w-full dark:hidden" /><Image src={white} width={1008} format="png" alt="Institute of Biomedical Engineering, University of Toronto" class="hidden w-full dark:block" /></a><p class="text-sm text-quiet">© {new Date().getFullYear()} {site.name}</p></div><ul class="grid grid-cols-2 content-start gap-x-6 text-[0.95rem]" aria-label="All pages">
+      {pages.map(([label, href]) => <li><a class="inline-block py-1 hover:underline hover:decoration-accent hover:underline-offset-4" href={href}>{label}</a></li>)}
+    </ul><address class="text-[0.95rem] leading-normal not-italic">Rosebrugh Building, Room 420<br>164 College Street<br>Toronto, Ontario M5S 3G9<br><a class="link mt-1.5 inline-block" href={site.map} target="_blank" rel="noopener">Directions</a><br><a class="link mt-1.5 inline-block" href={`mailto:${site.email}`}>{site.email}</a><br><span class="mt-1.5 inline-block">{site.phone}</span></address></div></footer>

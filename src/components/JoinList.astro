@@ -1,0 +1,17 @@
+---
+import Panel from "../layouts/Panel.astro";
+import { joinLinks } from "../lib/join";
+interface Props { title: string; path: string; intro: string[]; items: { title: string; kind: string; text: string }[] }
+const { title, path, intro, items } = Astro.props;
+---
+<Panel heading="Join Us" title={title} links={joinLinks} current={path} canonical={path}>
+  <h1 class="text-3xl leading-tight sm:text-4xl">{title}</h1>
+  <div class="prose mt-5 measure text-lg">{intro.map((t) => <p>{t}</p>)}</div>
+  {items.map((it) => (
+    <section class="mt-10 border-t border-line pt-8">
+      <h2 class="text-2xl">{it.title}</h2><p class="mt-1 text-quiet">{it.kind}</p>
+      <div class="prose mt-4 measure">{it.text.split("\n\n").map((t) => <p>{t}</p>)}</div>
+      <p class="mt-5"><a class="link" href="/join/how-to-apply/">How to apply</a></p>
+    </section>
+  ))}
+</Panel>

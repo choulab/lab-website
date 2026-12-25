@@ -1,0 +1,6 @@
+---
+import NewsYear from "../../components/NewsYear.astro";
+import { getNewsYears } from "../../lib/content";
+const [latest] = await getNewsYears();
+---
+<NewsYear year={latest} />

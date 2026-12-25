@@ -1,0 +1,12 @@
+---
+import Panel from "../../layouts/Panel.astro";
+import { joinLinks } from "../../lib/join";
+import join from "../../data/join.json";
+import site from "../../data/site.json";
+const path = "/join/how-to-apply/";
+---
+<Panel heading="Join Us" title="How to apply" links={joinLinks} current={path} canonical={path}>
+  <h1 class="text-3xl leading-tight sm:text-4xl">How to apply</h1>
+  <p class="mt-5 text-lg">Write to Leo at <a class="link" href={`mailto:${site.email}`}>{site.email}</a>.</p>
+  {join.apply.map((s) => <section class="mt-10 border-t border-line pt-8"><h2 class="text-2xl">{s.title}</h2><p class="prose measure mt-3">{s.text}</p></section>)}
+</Panel>
