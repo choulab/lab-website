@@ -3,6 +3,7 @@ name: Ryan Lee
 status: alumni
 start: "2019"
 end: "2026"
+now: "Co-Founder, Scry Bio"
 photo: /src/assets/people/ryan-lee.jpg
 interests:
 - DNA nanotechnology
