@@ -2,6 +2,7 @@
 name: Abdulmateen Aderinto
 status: alumni
 degree: MASc
+start: "Sep 2019"
 end: "Jan 2022"
 now: "Associate Scientist, Vital Bio"
 photo: /src/assets/people/abdulmateen-aderinto.jpg
