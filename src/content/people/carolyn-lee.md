@@ -12,6 +12,8 @@ education:
 - degree: HBSc in Biochemistry and Neuroscience
   institution: University of Toronto
   year: 2026
+links:
+  email: carolynrs.lee@mail.utoronto.ca
 ---
 
 Carolyn is a MASc Biomedical Engineering student at the University of Toronto. Her research interests include synthetic biology, DNA nanotechnology, immunoengineering.

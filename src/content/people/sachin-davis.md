@@ -2,6 +2,7 @@
 name: Sachin Davis
 status: alumni
 degree: MASc
+start: "2020"
 end: "2022"
 now: "PhD candidate, UPenn Bioengineering"
 photo: /src/assets/people/sachin-davis.jpg

@@ -2,6 +2,7 @@
 name: Eric Chiu
 status: current
 role: PhD candidate
+start: "Sep 2024"
 photo: /src/assets/people/eric-chiu.jpg
 interests:
 - Cancer immunotherapy

@@ -2,6 +2,7 @@
 name: Stuti Joshi
 status: alumni
 degree: MASc
+start: "2019"
 end: "2022"
 now: "Applications Scientist, PacBio"
 photo: /src/assets/people/stuti-joshi.jpg

@@ -2,6 +2,7 @@
 name: Travis Douglas
 status: alumni
 degree: PhD
+start: "2019"
 end: "2025"
 now: "Market Development Manager, Siemens Healthineers"
 photo: /src/assets/people/travis-douglas.jpg

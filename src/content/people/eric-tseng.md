@@ -2,6 +2,7 @@
 name: Eric Tseng
 status: current
 role: PhD candidate
+start: "Sep 2020"
 photo: /src/assets/people/eric-tseng.jpg
 interests:
 - DNA nanotechnology
