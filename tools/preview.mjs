@@ -50,7 +50,7 @@ await flush();
 
 let home = await lightbox(await readFile("dist/index.html", "utf8"));
 const css = home.match(/<link rel="stylesheet" href="([^"]+)"/)[1];
-await writeFile(`${out}/f/site.css`, await replaceAsync(await readFile(`dist${css}`, "utf8"), /url\((\/_astro\/[^)]+)\)/g, async (_, u) => `url(./${basename(await copy(u))})`));
+await writeFile(`${out}/f/site.css`, await replaceAsync((await readFile(`dist${css}`, "utf8")).replace(/,\s*url\([^)]+\.woff\)\s*format\("woff"\)/g, ""), /url\((\/_astro\/[^)]+)\)/g, async (_, u) => `url(./${basename(await copy(u))})`));
 home = home.replace(/<link rel="stylesheet"[^>]*>/, '<link rel="stylesheet" href="./f/site.css">');
 home = home.replace(/<link rel="(canonical|icon|apple-touch-icon|alternate)"[^>]*>|<meta (property|name)="(og|twitter):[^>]*>/g, "");
 home = home.replace("</head>", `<meta name="claude:search" content="Full preview of the Chou Lab website: home, research areas, team, publications with filters, news by year, join us, resources and contact."><link rel="icon" href="${await copy("/favicon-32.png")}"></head>`);
