@@ -4,7 +4,7 @@ status: alumni
 degree: ""
 start: "2019"
 end: "2026"
-now: "Co-Founder, Scry Bio"
+now: "Co-Founder, start-up"
 photo: /src/assets/people/ryan-lee.jpg
 interests:
 - DNA nanotechnology
