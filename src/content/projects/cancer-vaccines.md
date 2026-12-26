@@ -2,8 +2,6 @@
 title: Cancer vaccines
 area: immuno-materials
 order: 1
-figure: /src/assets/research/lymph-node-targeting.png
-caption: DNA nanoparticles (orange) in a lymph node. Cell nuclei are blue.
 ---
 
 A cancer vaccine teaches T cells to recognize a tumour. It needs two ingredients: a tumour antigen, so the T cells know what to look for, and a signal that tells the immune system to take that antigen seriously. If the two end up in different cells, the lesson can fail. We build DNA nanoparticles that carry both.
