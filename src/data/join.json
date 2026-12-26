@@ -19,7 +19,8 @@
   },
   "undergraduate": {
     "intro": [
-      "We offer a limited number of fully-funded summer internship positions each year. Our lab can also sponsor undergraduate design competitions and thesis projects."
+      "We take undergraduates for 8 to 12 months. Some students start in the summer on a scholarship and continue into the fall, but we do not take students for the summer only.",
+      "Our lab can also sponsor undergraduate design competitions and thesis projects."
     ],
     "items": [
       {
@@ -29,7 +30,7 @@
       },
       {
         "title": "Project title to add",
-        "kind": "Summer internship",
+        "kind": "Summer start, continuing into the fall",
         "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris."
       }
     ]
@@ -45,14 +46,14 @@
     },
     {
       "title": "Undergraduate students",
-      "text": "We welcome undergraduates from Canada and abroad, and have hosted both. We offer a limited number of fully-funded summer internship positions each year. Our lab can also sponsor undergraduate design competitions and thesis projects.\n\nA commitment of 8 to 12 months is necessary. Please look into these scholarships, which can support part of your time with us:\n\n- [NSERC Undergraduate Student Research Awards (USRA)](https://bme.utoronto.ca/prospective-student/undergraduate-research-award/), for Canadian citizens and permanent residents\n- [Engineering Science summer research awards](https://engsci.utoronto.ca/research-and-work/summer-research/summer-research-overview/), for U of T Engineering Science students\n- [Mitacs Globalink Research Internship](https://www.mitacs.ca/our-programs/globalink-research-internship-students/), for students at eligible universities outside Canada\n\nEmail Leo early in the year to introduce yourself and your interests, along with your CV and transcript."
+      "text": "We welcome undergraduates from Canada and abroad, and have hosted both. Our lab can also sponsor undergraduate design competitions and thesis projects.\n\nA commitment of 8 to 12 months is necessary. Some students start in the summer on a scholarship and continue into the fall, but we do not take students for the summer only. Please look into these scholarships, which can support the summer part:\n\n- [NSERC Undergraduate Student Research Awards (USRA)](https://bme.utoronto.ca/prospective-student/undergraduate-research-award/), for Canadian citizens and permanent residents\n- [Engineering Science summer research awards](https://engsci.utoronto.ca/research-and-work/summer-research/summer-research-overview/), for U of T Engineering Science students\n- [Mitacs Globalink Research Internship](https://www.mitacs.ca/our-programs/globalink-research-internship-students/), for students at eligible universities outside Canada\n\nEmail Leo early in the year to introduce yourself and your interests, along with your CV and transcript."
     }
   ],
   "faqs": [
     {
       "id": "getting-help",
       "question": "How do you work together, and is it easy to get help?",
-      "answer": "Yes, it is easy to get help here. I check in with everyone every two weeks, and the whole group meets every week. First-year students also meet with me weekly in their first term.\n\nThere are plenty of opportunities to talk in between, so if you are stuck or excited about a result, come and tell us."
+      "answer": "Yes, it is easy to get help here. I meet with everyone every two weeks in subgroups, and the whole group meets every week. First-year students also meet with me weekly in their first term.\n\nThere are plenty of opportunities to talk in between, so if you are stuck or excited about a result, come and tell us."
     },
     {
       "id": "collaboration",
