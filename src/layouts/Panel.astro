@@ -1,8 +1,9 @@
 ---
 // A page with the left panel: Research, News and Join Us.
+// "open" is the link whose "sections" are listed under it: a research area and its projects.
 import Base from "./Base.astro";
-interface Props { heading: string; title: string; links: [string, string][]; current: string; canonical?: string; numbered?: boolean; description?: string }
-const { heading, title, links, current, canonical, numbered = true, description } = Astro.props;
+interface Props { heading: string; title: string; links: [string, string][]; current: string; canonical?: string; numbered?: boolean; description?: string; open?: string; sections?: [string, string][] }
+const { heading, title, links, current, canonical, numbered = true, description, open = current, sections = [] } = Astro.props;
 ---
 <Base title={title} canonical={canonical} description={description}>
   <div class="wrap grid gap-x-16 pt-10 sm:pt-14 panel-cols">
@@ -11,7 +12,13 @@ const { heading, title, links, current, canonical, numbered = true, description 
       <nav aria-labelledby="panel-title" class="mt-5 border-b border-line pb-5 lg:mt-7 lg:border-0 lg:pb-0">
         <ul class={numbered ? "lg:block lg:divide-y lg:divide-line lg:border-y lg:border-line divide-y divide-line" : "lg:block lg:divide-y lg:divide-line lg:border-y lg:border-line flex flex-wrap gap-x-5"}>
           {links.map(([label, href], i) => (
-            <li><a href={href} aria-current={href === current ? "page" : undefined} class={numbered ? "py-3 group flex items-baseline gap-4 text-[0.9rem] leading-snug tracking-[0.04em] text-quiet uppercase hover:text-ink aria-[current=page]:font-medium aria-[current=page]:text-ink" : "py-3 lg:py-1.5 group flex items-baseline gap-4 text-[0.9rem] leading-snug tracking-[0.04em] text-quiet uppercase hover:text-ink aria-[current=page]:font-medium aria-[current=page]:text-ink"}>{numbered && <span class="font-mono text-[0.8125rem] font-normal tracking-normal group-aria-[current=page]:text-accent" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>}<span class="decoration-accent decoration-2 underline-offset-6 group-hover:underline max-lg:group-aria-[current=page]:underline">{label}</span></a></li>
+            <li><a href={href} aria-current={href === current ? "page" : href === open ? "true" : undefined} class={numbered ? "py-3 group flex items-baseline gap-4 text-[0.9rem] leading-snug tracking-[0.04em] text-quiet uppercase hover:text-ink aria-[current]:font-medium aria-[current]:text-ink" : "py-3 lg:py-1.5 group flex items-baseline gap-4 text-[0.9rem] leading-snug tracking-[0.04em] text-quiet uppercase hover:text-ink aria-[current]:font-medium aria-[current]:text-ink"}>{numbered && <span class="font-mono text-[0.8125rem] font-normal tracking-normal group-aria-[current]:text-accent" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>}<span class="decoration-accent decoration-2 underline-offset-6 group-hover:underline max-lg:group-aria-[current]:underline">{label}</span></a>
+              {href === open && sections.length > 0 && (
+                <ul class="sections">
+                  {sections.map(([name, to]) => <li><a href={to} aria-current={to === current ? "page" : undefined}>{name}</a></li>)}
+                </ul>
+              )}
+            </li>
           ))}
         </ul>
       </nav>

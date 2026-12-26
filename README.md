@@ -14,7 +14,7 @@ The source for [choulab.org](https://choulab.org). Built with [Astro](https://as
 | People | `src/content/people/`, with portraits in `src/assets/people/` |
 | Publications | `src/content/publications/` |
 | Research areas | `src/content/research/`, with icons in `src/assets/icons/<area>.svg` |
-| Research projects | `src/content/projects/`, with icons in `src/assets/icons/<project>.svg` |
+| Research projects | `src/content/projects/`, with icons in `src/assets/icons/<project>.svg`. Each project has its own page; `panel` is an optional shorter name for the left panel |
 | Join Us | `src/data/join.json` |
 | Resources | `src/data/resources.json` |
 | Home page sentence, email, phone | `src/data/site.json` |

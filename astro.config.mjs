@@ -22,9 +22,22 @@ const dropUnusedOriginals = {
   },
 };
 
+// In Markdown text, links to other sites open in a new tab, as they do on Publications.
+const newTab = () => (/** @type {any} */ tree) => {
+  const walk = (/** @type {any} */ node) => {
+    if (node.tagName === "a" && /^https?:/.test(node.properties.href)) {
+      Object.assign(node.properties, { target: "_blank", rel: "noopener" });
+      node.children.push({ type: "element", tagName: "span", properties: { className: ["sr-only"] }, children: [{ type: "text", value: " (opens in a new tab)" }] });
+    }
+    node.children?.forEach(walk);
+  };
+  walk(tree);
+};
+
 export default defineConfig({
   site: "https://choulab.org",
   trailingSlash: "always",
+  markdown: { rehypePlugins: [newTab] },
   integrations: [sitemap(), dropUnusedOriginals],
   vite: { plugins: [tailwindcss()] },
 });

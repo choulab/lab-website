@@ -1,7 +1,7 @@
 ---
 title: Programmable immuno-materials
 order: 2
-summary: Cancer vaccines, immune complexes and lymph node targeting.
+summary: Vaccines and immune complexes built with every antigen in its place.
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+The immune system tells friend from foe by the molecules it meets, how many there are and how they are spaced. DNA nanoparticles give us control over all three. We can put an antigen in one spot and an immune-activating signal a few nanometres away, then watch how immune cells react. What we learn goes into the design of vaccines and immunotherapies.
