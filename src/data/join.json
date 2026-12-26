@@ -36,16 +36,43 @@
   },
   "apply": [
     {
-      "title": "Postdocs",
-      "text": "Prospective postdoctoral scholars should send Leo an email and discuss your research interests (include your CV and contact details of three references). It would be great if you can suggest potential topics you are interested in working on. You're certainly not bound by this, it is merely a starting point of conversation."
+      "title": "Postdoctoral fellows",
+      "text": "Prospective postdoctoral fellows should send Leo an email and discuss your research interests (include your CV and contact details of three references). It would be great if you can suggest potential topics you are interested in working on. You're certainly not bound by this, it is merely a starting point of conversation.\n\nWe interview candidates when their research interests fit well with the lab's current projects and funding opportunities."
     },
     {
       "title": "Graduate students",
-      "text": "We are always looking for highly motivated students with a passion for engineering biology and developing new biomedical technologies to join our mission-driven and dynamic work environment. Prospective students should send Leo an email to introduce yourself, what your interests are, along with your up-to-date CV and transcript."
+      "text": "We are always looking for highly motivated students with a passion for engineering biology and developing new biomedical technologies to join our mission-driven and dynamic work environment. Prospective students should send Leo an email to introduce yourself, what your interests are, along with your up-to-date CV and transcript.\n\nPlease also visit the BME website for [graduate admissions instructions](https://bme.utoronto.ca/prospective-student/admission-to-graduate-studies/). If you look like a potential good fit, Leo will reply with his availability to schedule an interview."
     },
     {
       "title": "Undergraduate students",
-      "text": "We offer a limited number of fully-funded summer internship positions each year. Our lab can also sponsor undergraduate design competitions and thesis projects. Interested individuals are advised to email Leo early in the year to introduce yourself, your interests, along with your CV and transcript."
+      "text": "We welcome undergraduates from Canada and abroad, and have hosted both. We offer a limited number of fully-funded summer internship positions each year. Our lab can also sponsor undergraduate design competitions and thesis projects.\n\nA commitment of 8 to 12 months is necessary. Please look into these scholarships, which can support part of your time with us:\n\n- [NSERC Undergraduate Student Research Awards (USRA)](https://bme.utoronto.ca/prospective-student/undergraduate-research-award/), for Canadian citizens and permanent residents\n- [Engineering Science summer research awards](https://engsci.utoronto.ca/research-and-work/summer-research/summer-research-overview/), for U of T Engineering Science students\n- [Mitacs Globalink Research Internship](https://www.mitacs.ca/our-programs/globalink-research-internship-students/), for students at eligible universities outside Canada\n\nEmail Leo early in the year to introduce yourself and your interests, along with your CV and transcript."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "getting-help",
+      "question": "How do you work together, and is it easy to get help?",
+      "answer": "Yes, it is easy to get help here. I check in with everyone every two weeks, and the whole group meets every week. First-year students also meet with me weekly in their first term.\n\nThere are plenty of opportunities to talk in between, so if you are stuck or excited about a result, come and tell us."
+    },
+    {
+      "id": "collaboration",
+      "question": "How does collaboration work in the lab?",
+      "answer": "Every student has ownership of their own project, so you will always have something that is yours. Our projects also overlap in many places, and collaborations grow organically from there. You will have plenty of people around you to share ideas and skills with."
+    },
+    {
+      "id": "introductory-email",
+      "question": "I'm an undergraduate or prospective graduate student. How do I approach a PI and write an introductory email?",
+      "answer": "Be yourself. The emails I enjoy most are authentic ones that tell me who you are and what your own personal brand is. Please write it in your own words, and never send AI slop.\n\nThese questions are a good place to start:\n\n- Why does our lab make sense as your next step, given your past experience and expertise?\n- What do you hope to achieve?\n- What are your future ambitions?\n\nI share more advice in [this interview with BME](https://bme.utoronto.ca/news/how-to-approach-professors-when-applying-to-graduate-school/)."
+    },
+    {
+      "id": "background",
+      "question": "What background or prerequisites do I need to join your lab?",
+      "answer": "There is no single right background. Our work is interdisciplinary, and we welcome skills from all disciplines. Hands-on skills are a plus. If you are not sure how yours would fit, write to me and we can figure it out together."
+    },
+    {
+      "id": "mentorship",
+      "question": "What is Leo's mentorship style?",
+      "answer": "I am very hands-on with the science and hands-off with how you manage your time. I set high expectations and I will challenge you, but I am also your biggest ally and supporter.\n\nWe meet one-on-one twice a year to set your development goals and three times a year to discuss project strategy. Between those meetings, you submit a short report every two weeks, and we meet whenever something needs discussion.\n\nI want you to own your project. That means learning to spot gaps, form hypotheses, design experiments and defend your ideas. First-year students get closer guidance and build their projects together as a cohort, with weekly meetings in the first term.\n\nYou will do well here if you are curious, open to feedback and willing to take initiative."
     }
   ]
 }

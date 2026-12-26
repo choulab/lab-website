@@ -18,6 +18,9 @@ export const inline = (s: string) =>
   esc(s)
     .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, `<a class="link" href="$2" target="_blank" rel="noopener">$1${newTab}</a>`)
     .replace(/\*([^*]+)\*/g, "<em>$1</em>");
+/** Longer text: a blank line starts a new paragraph, and lines that start with "- " make a list. */
+export const blocks = (s: string) =>
+  s.split("\n\n").map((b) => (b.startsWith("- ") ? `<ul>${b.split("\n").map((l) => `<li>${inline(l.slice(2))}</li>`).join("")}</ul>` : `<p>${inline(b)}</p>`)).join("");
 /** The same line without its links. */
 export const plain = (s: string) => s.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*([^*]+)\*/g, "$1");
 

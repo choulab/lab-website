@@ -15,7 +15,7 @@ The source for [choulab.org](https://choulab.org). Built with [Astro](https://as
 | Publications | `src/content/publications/` |
 | Research areas | `src/content/research/`, with icons in `src/assets/icons/<area>.svg` |
 | Research projects | `src/content/projects/`, with icons in `src/assets/icons/<project>.svg`. Projects appear on their area's page; `panel` is an optional shorter name for the left panel |
-| Join Us | `src/data/join.json` |
+| Join Us and its FAQs | `src/data/join.json`. In `apply` and `faqs`, `\n\n` starts a new paragraph, lines starting with `- ` make a list, and links are `[words](https://address)` |
 | Resources | `src/data/resources.json` |
 | Home page sentence, email, phone | `src/data/site.json` |
 | Slides at the top of the home page | `src/components/Slider.astro`, with images in `src/assets/site/` |

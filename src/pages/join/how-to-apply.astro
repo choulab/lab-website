@@ -1,12 +1,33 @@
 ---
 import Panel from "../../layouts/Panel.astro";
 import { joinLinks } from "../../lib/join";
+import { blocks } from "../../lib/content";
 import join from "../../data/join.json";
 import site from "../../data/site.json";
 const path = "/join/how-to-apply/";
 ---
 <Panel heading="Join Us" title="How to apply" links={joinLinks} current={path} canonical={path}>
   <h1 class="text-3xl leading-tight sm:text-4xl">How to apply</h1>
-  <p class="mt-5 text-lg">Write to Leo at <a class="link" href={`mailto:${site.email}`}>{site.email}</a>.</p>
-  {join.apply.map((s) => <section class="mt-10 border-t border-line pt-8"><h2 class="text-2xl">{s.title}</h2><p class="prose measure mt-3">{s.text}</p></section>)}
+  <p class="mt-5">Write to Leo at <a class="link" href={`mailto:${site.email}`}>{site.email}</a>. If you have questions first, the <a class="link" href="#faqs">FAQs</a> may help.</p>
+  {join.apply.map((s) => <section class="mt-10 border-t border-line pt-8"><h2 class="text-2xl">{s.title}</h2><div class="prose measure mt-3" set:html={blocks(s.text)} /></section>)}
+  <section class="mt-10 border-t border-line pt-8" aria-labelledby="faqs">
+    <h2 id="faqs" class="text-2xl">FAQs</h2>
+    <p class="mt-3">We are glad you are thinking about joining us. Here are Leo's answers to some common questions.</p>
+    <div class="faqs">
+      {join.faqs.map((f, i) => (
+        <details id={f.id}>
+          <summary><span class="faq-n" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span><span class="faq-q">{f.question}</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 6 4.5 4.5L12.5 6" /></svg></summary>
+          <div class="prose" set:html={blocks(f.answer)} />
+        </details>
+      ))}
+    </div>
+  </section>
+  <script is:inline>
+    {
+      // An address that ends in a question's id, such as #mentorship, opens its answer.
+      const open = () => { const d = document.getElementById(location.hash.slice(1)); if (d?.matches(".faqs details")) { d.open = true; d.scrollIntoView(); } };
+      addEventListener("hashchange", open);
+      open();
+    }
+  </script>
 </Panel>

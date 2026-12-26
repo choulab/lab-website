@@ -121,6 +121,19 @@ main{flex:1 0 auto;min-width:0}
 .sections a{display:block;padding:.45rem 0 .45rem .8rem;border-left:2px solid var(--line);font-size:.9rem;line-height:1.35;color:var(--quiet)}
 .sections a:hover{color:var(--ink)}
 .sections a[aria-current]{color:var(--ink);border-color:var(--accent)}
+/* FAQs on How to apply: numbered lines like the left panel; an open answer has the orange bar */
+.faqs{margin-top:1.5rem;border-block:1px solid var(--line)}
+.faqs details+details{border-top:1px solid var(--line)}
+.faqs summary{display:flex;align-items:baseline;gap:1rem;padding-block:.85rem;line-height:1.4;color:var(--quiet);cursor:pointer;list-style:none}
+.faqs summary::-webkit-details-marker{display:none}
+.faqs summary:hover,.faqs [open]>summary{color:var(--ink)}
+.faqs [open]>summary{font-weight:500}
+.faqs summary:hover .faq-q{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:6px}
+.faq-n{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:.8125rem;font-weight:400}
+.faqs [open] .faq-n{color:var(--accent)}
+.faqs svg{flex:none;align-self:center;width:1rem;margin-left:auto;fill:none;stroke:currentColor;stroke-width:1.5}
+.faqs [open] svg{transform:rotate(180deg)}
+.faqs .prose{margin:.15rem 0 1.4rem 1.975rem;padding-left:.8rem;border-left:2px solid var(--accent)}
 @media (prefers-reduced-motion:no-preference){html:has(.sections){scroll-behavior:smooth}}
 .project{margin-top:2.75rem;padding-top:2.25rem}
 .project .prose{margin-top:1rem;display:flow-root}
