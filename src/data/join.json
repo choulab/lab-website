@@ -6,33 +6,36 @@
     ],
     "items": [
       {
-        "title": "Position title to add",
-        "kind": "Postdoctoral fellow",
-        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+        "title": "How receptor spacing switches on B and T cells",
+        "text": "We use DNA origami to set the spacing between receptors on the surface of B and T cells. We then ask which surface proteins gather around them (the surface interactome), and how that changes signalling and cell state."
       },
       {
-        "title": "Position title to add",
-        "kind": "PhD student",
-        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+        "title": "How existing antibodies change nanoparticle delivery",
+        "text": "Some patients may already carry antibodies against a nanoparticle before they are ever treated with it. We study how those antibodies change how quickly it is cleared and what the immune system does next."
+      },
+      {
+        "title": "Finding the receptors that let nanoparticles into cells",
+        "text": "Nanoparticles enter cells through molecules on the surface, and often nobody knows which ones. If we find them, we can design nanoparticles for one type of cell on purpose."
+      },
+      {
+        "title": "DNA virus-like particles that deliver genome editors",
+        "text": "We build DNA nanoparticles that borrow their design from viruses. This project adapts them to carry genome editors into cells."
+      },
+      {
+        "title": "DNA hydrogels that keep tumour tissue alive",
+        "text": "We make soft gels held together by DNA to support small pieces of tumour in the lab. Tuning their stiffness lets us ask how the surrounding tissue affects tumour growth."
+      },
+      {
+        "title": "Following DNA origami vaccines to the lymph nodes",
+        "text": "A cancer vaccine has to reach the lymph nodes, where T cells are trained. We use origamiFISH and its flow cytometry version, origamiFISH-Flow, to learn how the design of a DNA origami vaccine changes what arrives."
       }
-    ]
+    ],
+    "note": "These projects are open to postdoctoral fellows, graduate students and undergraduates. When you write, tell us which one interests you."
   },
   "undergraduate": {
     "intro": [
       "We take undergraduates for 8 to 12 months. Some students start in the summer on a scholarship and continue into the fall, but we do not take students for the summer only.",
       "Our lab can also sponsor undergraduate design competitions and thesis projects."
-    ],
-    "items": [
-      {
-        "title": "Project title to add",
-        "kind": "Thesis project",
-        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris."
-      },
-      {
-        "title": "Project title to add",
-        "kind": "Summer start, continuing into the fall",
-        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris."
-      }
     ]
   },
   "apply": [
@@ -46,7 +49,7 @@
     },
     {
       "title": "Undergraduate students",
-      "text": "We welcome undergraduates from Canada and abroad, and have hosted both. Our lab can also sponsor undergraduate design competitions and thesis projects.\n\nA commitment of 8 to 12 months is necessary. Some students start in the summer on a scholarship and continue into the fall, but we do not take students for the summer only. Please look into these scholarships, which can support the summer part:\n\n- [NSERC Undergraduate Student Research Awards (USRA)](https://bme.utoronto.ca/prospective-student/undergraduate-research-award/), for Canadian citizens and permanent residents\n- [Engineering Science summer research awards](https://engsci.utoronto.ca/research-and-work/summer-research/summer-research-overview/), for U of T Engineering Science students\n- [Mitacs Globalink Research Internship](https://www.mitacs.ca/our-programs/globalink-research-internship-students/), for students at eligible universities outside Canada\n\nEmail Leo early in the year to introduce yourself and your interests, along with your CV and transcript."
+      "text": "We welcome undergraduates from Canada and abroad, and have hosted both. Our lab can also sponsor undergraduate design competitions and thesis projects.\n\nA commitment of 8 to 12 months is necessary. Some students start in the summer on a scholarship and continue into the fall, but we do not take students for the summer only. Please look into these scholarships, which can support the summer part:\n\n- [NSERC Undergraduate Student Research Awards (USRA)](https://bme.utoronto.ca/prospective-student/undergraduate-research-award/), for Canadian citizens and permanent residents\n- [Engineering Science Research Opportunities Program (ESROP)](https://engsci.utoronto.ca/research-and-work/summer-research/esrop-u-of-t-2/), for U of T Engineering Science students\n- [Mitacs Globalink Research Internship](https://www.mitacs.ca/our-programs/globalink-research-internship-students/), for students at eligible universities outside Canada\n\nEmail Leo early in the year to introduce yourself and your interests, along with your CV and transcript."
     }
   ],
   "faqs": [
