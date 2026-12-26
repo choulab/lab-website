@@ -18,7 +18,7 @@ const years = [...new Set(photos.map((p) => yearOf(p.data.date)))];
         <p class="pi-label">{pi.data.role}</p>
         <h2 id="pi" class="pi-name"><a href={`/team/${pi.id}/`}>{pi.data.name}</a></h2>
         <p class="pi-role">{pi.data.position}</p>
-        <div class="prose">{pi.data.cardBio.map((t) => <p>{t}</p>)}</div>
+        <div class="prose">{pi.data.cardBio.map((t) => <p set:html={inline(t)} />)}</div>
         <ul class="pi-links"><PersonLinks person={pi} as="li" /></ul>
       </div>
     </div></section>
