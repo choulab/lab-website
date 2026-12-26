@@ -22,9 +22,8 @@ education:
   year: 2008
 links:
   email: leo.chou@utoronto.ca
-  twitter: https://twitter.com/leochou0814
   scholar: https://scholar.google.ca/citations?user=SmitgU0AAAAJ&hl=en
-  github: https://github.com/lytchou
+  linkedin: https://www.linkedin.com/in/chouleo/
 citedAs:
 - Chou LYT
 ---

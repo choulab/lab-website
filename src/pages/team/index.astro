@@ -30,7 +30,6 @@ const years = [...new Set(photos.map((p) => yearOf(p.data.date)))];
             <a href={`/team/${id}/`} class="group block"><Image src={p.photo!} width={600} height={600} fit="cover" alt="" class="aspect-square w-full bg-band object-cover" /><h3 class="mt-4 text-xl leading-snug group-hover:underline group-hover:decoration-accent group-hover:decoration-2 group-hover:underline-offset-4 sm:text-[1.4rem]">{p.name}</h3></a>
             <p class="mt-0.5">{p.role}</p>
             {p.links.email ? <p class="text-[0.95rem] break-words"><a class="text-quiet hover:text-ink hover:underline hover:decoration-accent hover:underline-offset-4" href={`mailto:${p.links.email}`}>{p.links.email.split("@")[0]}<wbr />@{p.links.email.split("@")[1]}</a></p> : <p class="text-[0.95rem]"><em class="text-quiet">Email to add</em></p>}
-            {p.start ? <p class="text-[0.95rem] text-quiet">Since {p.start}</p> : <p class="text-[0.95rem] text-quiet italic">Start date to add</p>}
           </li>
         ))}
       </ul>
