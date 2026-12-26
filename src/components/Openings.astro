@@ -1,5 +1,5 @@
 ---
-// Current openings: the projects we are recruiting for.
+// Current openings: the projects we are recruiting for, then funding.
 import Panel from "../layouts/Panel.astro";
 import { joinLinks } from "../lib/join";
 import { inline } from "../lib/content";
@@ -14,6 +14,10 @@ const { openings } = join;
     <h2 id="projects" class="text-2xl sm:text-[1.8rem]">Projects we are recruiting for</h2>
     <p class="prose mt-4 measure">{openings.note}</p>
     {openings.items.map((it) => <div class="mt-7"><h3 class="text-xl">{it.title}</h3><p class="prose mt-2 measure" set:html={inline(it.text)} /></div>)}
+  </section>
+  <section class="mt-10 border-t border-line pt-8" aria-labelledby="funding">
+    <h2 id="funding" class="text-2xl sm:text-[1.8rem]">Funding</h2>
+    <p class="prose mt-4 measure">{openings.funding}</p>
   </section>
   <p class="mt-10 border-t border-line pt-8"><a class="link" href="/join/how-to-apply/">How to apply</a></p>
 </Panel>
