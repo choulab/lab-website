@@ -3,7 +3,7 @@ import Mark from "./Mark.astro";
 import pages from "../data/pages.json";
 const path = Astro.url.pathname;
 ---
-<header class="sticky top-0 z-40 border-b border-line bg-page"><nav class="wrap flex h-18 items-center gap-2" aria-label="Main"><a href="/" class="mr-auto flex items-center gap-3 text-mark"><Mark class="size-10" /><span class="font-serif text-[1.6rem] leading-none text-head">Chou Lab</span></a><ul id="menu" class="absolute inset-x-0 top-full hidden border-b border-line bg-page px-5 py-3 data-open:block sm:px-8 lg:static lg:flex lg:gap-7 lg:border-0 lg:p-0">
+<header class="sticky top-0 z-40 border-b border-line bg-page"><nav class="wrap flex h-18 items-center gap-2" aria-label="Main"><a href="/" class="mr-auto flex items-center gap-3 text-mark"><Mark class="size-10" /><span class="brand font-serif text-head">Chou Lab<span class="brand-uni">University of Toronto</span></span></a><ul id="menu" class="absolute inset-x-0 top-full hidden border-b border-line bg-page px-5 py-3 data-open:block sm:px-8 lg:static lg:flex lg:gap-7 lg:border-0 lg:p-0">
       {pages.map(([label, href]) => (
         <li><a href={href} aria-current={path.startsWith(href) ? "page" : undefined} class="block py-2.5 hover:text-link hover:underline hover:decoration-accent hover:underline-offset-8 aria-[current=page]:underline aria-[current=page]:decoration-accent aria-[current=page]:underline-offset-8">{label}</a></li>
       ))}

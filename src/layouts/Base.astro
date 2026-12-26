@@ -31,8 +31,7 @@ const url = new URL(canonical ?? Astro.url.pathname, Astro.site).href;
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={url} />
-    <meta property="og:image" content={new URL("/og.jpg", Astro.site).href} />
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content="summary" />
     <script is:inline>
       {
         // Start from the visitor's saved choice, or else from their device setting.

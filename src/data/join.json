@@ -49,8 +49,8 @@
   "faqs": [
     {
       "id": "getting-help",
-      "question": "How do you work together, and is it easy to get help?",
-      "answer": "Yes, it is easy to get help here. I meet with everyone every two weeks in subgroups, and the whole group meets every week. First-year students also meet with me weekly in their first term.\n\nThere are plenty of opportunities to talk in between, so if you are stuck or excited about a result, come and tell us."
+      "question": "How does the lab work together, and is it easy to get help?",
+      "answer": "Yes, it is easy to get help here. Leo meets with everyone every two weeks in subgroups, and the whole group meets every week. First-year students also meet with Leo weekly in their first term.\n\nThere are plenty of opportunities to talk in between, so students who are stuck, or excited about a result, can always come and talk."
     },
     {
       "id": "collaboration",
@@ -59,18 +59,18 @@
     },
     {
       "id": "introductory-email",
-      "question": "I'm an undergraduate or prospective graduate student. How do I approach a PI and write an introductory email?",
-      "answer": "Be yourself. The emails I enjoy most are authentic ones that tell me who you are and what your own personal brand is. Please write it in your own words, and never send AI slop.\n\nThese questions are a good place to start:\n\n- Why does our lab make sense as your next step, given your past experience and expertise?\n- What do you hope to achieve?\n- What are your future ambitions?\n\nI share more advice in [this interview with BME](https://bme.utoronto.ca/news/how-to-approach-professors-when-applying-to-graduate-school/)."
+      "question": "How should undergraduates and prospective graduate students approach a PI and write an introductory email?",
+      "answer": "Be yourself. The emails Leo enjoys most are authentic ones that say who you are and what your own personal brand is. Please write it in your own words, and never send AI slop.\n\nThese questions are a good place to start:\n\n- Why does our lab make sense as your next step, given your past experience and expertise?\n- What do you hope to achieve?\n- What are your future ambitions?\n\nLeo shares more advice in [this interview with BME](https://bme.utoronto.ca/news/how-to-approach-professors-when-applying-to-graduate-school/)."
     },
     {
       "id": "background",
-      "question": "What background or prerequisites do I need to join your lab?",
-      "answer": "There is no single right background. Our work is interdisciplinary, and we welcome skills from all disciplines. Hands-on skills are a plus. If you are not sure how yours would fit, write to me and we can figure it out together."
+      "question": "What background or prerequisites do I need to join the lab?",
+      "answer": "There is no single right background. Our work is interdisciplinary, and we welcome skills from all disciplines. Hands-on skills are a plus. If you are not sure how yours would fit, write to Leo and he can help you figure it out."
     },
     {
       "id": "mentorship",
       "question": "What is Leo's mentorship style?",
-      "answer": "I am very hands-on with the science and hands-off with how you manage your time. I set high expectations and I will challenge you, but I am also your biggest ally and supporter.\n\nWe meet one-on-one twice a year to set your development goals and three times a year to discuss project strategy. Between those meetings, you submit a short report every two weeks, and we meet whenever something needs discussion.\n\nI want you to own your project. That means learning to spot gaps, form hypotheses, design experiments and defend your ideas. First-year students get closer guidance and build their projects together as a cohort, with weekly meetings in the first term.\n\nYou will do well here if you are curious, open to feedback and willing to take initiative."
+      "answer": "Leo is very hands-on with the science and hands-off with how you manage your time. He sets high expectations and will challenge you, but he is also your biggest ally and supporter.\n\nHe meets with each student one-on-one twice a year to set development goals and three times a year to discuss project strategy. Between those meetings, students submit a short report every two weeks, and they meet with Leo whenever something needs discussion.\n\nLeo wants you to own your project. That means learning to spot gaps, form hypotheses, design experiments and defend your ideas. First-year students get closer guidance and build their projects together as a cohort, with weekly meetings in the first term.\n\nYou will do well here if you are curious, open to feedback and willing to take initiative."
     }
   ]
 }

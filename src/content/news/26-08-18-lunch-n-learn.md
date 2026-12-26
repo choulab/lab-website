@@ -1,5 +1,5 @@
 ---
-title: Farshad and Leo hosts high school students for Lunch-N-Learn as part of the CREATE Engineering Design challenge.
+title: Farshad and Leo host high school students for Lunch-N-Learn as part of the CREATE Engineering Design challenge.
 date: 2026-08-18
 categories:
 - news

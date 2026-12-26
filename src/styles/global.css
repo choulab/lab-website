@@ -86,6 +86,14 @@
 }
 
 /* Page parts */
+/* Name beside the logo: one line on wide screens, two lines on narrow ones */
+.brand{font-size:1.35rem;line-height:1.15}
+.brand-uni{display:block;font-size:.95rem}
+@media (min-width:80rem){.brand{font-size:1.45rem;line-height:1}.brand-uni{display:inline;font-size:inherit;margin-left:.75rem;padding-left:.75rem;border-left:1px solid var(--quiet)}}
+/* Arrow after a research area on Home */
+.go{display:inline-block;margin-left:.4rem;font-family:var(--default-font-family,sans-serif);font-size:.85em;color:var(--accent);transition:transform .15s}
+.group:hover .go{transform:translateX(.25rem)}
+@media (prefers-reduced-motion:reduce){.go{transition:none}}
 body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
 main{flex:1 0 auto;min-width:0}
 .measure{max-width:38rem}
