@@ -2,7 +2,6 @@
 title: Immune complexes
 area: immuno-materials
 order: 2
-summary: What happens when antibodies stick to a nanoparticle, and how antigen spacing changes it.
 ---
 
 When antibodies stick to a virus or a nanoparticle, the result is called an immune complex. Immune cells may clear it, sound the alarm, or do both. What tips the balance? DNA nanoparticles are a good way to find out, because we decide where every antigen goes.

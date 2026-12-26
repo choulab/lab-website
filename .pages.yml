@@ -106,7 +106,6 @@ content:
       - { name: panel, label: Shorter name for the left panel, type: string }
       - { name: area, label: Area, type: select, required: true, options: { values: [drug-delivery, immuno-materials, oncology] } }
       - { name: order, label: Order within the area, type: number, required: true }
-      - { name: summary, label: Line on the area's page, type: string, required: true }
       - { name: figure, label: Figure, type: image, options: { media: images } }
       - { name: caption, label: Caption, type: string }
       - { name: body, label: Text, type: rich-text }

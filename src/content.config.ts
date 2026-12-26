@@ -94,7 +94,6 @@ const projects = defineCollection({
       panel: z.string().optional(), // a shorter name for the left panel
       area: reference("research"),
       order: z.number(),
-      summary: z.string(), // the line under the title on the area's page
       figure: image().optional(),
       caption: z.string().optional(),
     }),

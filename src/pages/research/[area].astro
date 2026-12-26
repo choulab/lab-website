@@ -1,6 +1,6 @@
 ---
-import Area from "../../../components/Area.astro";
-import { getAreas } from "../../../lib/content";
+import Area from "../../components/Area.astro";
+import { getAreas } from "../../lib/content";
 export const getStaticPaths = async () => (await getAreas()).map((area) => ({ params: { area: area.id }, props: { area } }));
 ---
 <Area area={Astro.props.area} />

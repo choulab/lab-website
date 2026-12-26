@@ -3,7 +3,6 @@ title: Mapping the cell surface
 panel: Surfaceome mapping
 area: oncology
 order: 1
-summary: Technologies to find new immunotherapy targets among the proteins that cover a cell.
 ---
 
 The proteins that cover a cell are together called its surfaceome. Many cancer immunotherapies work by latching onto one of them, so finding new ones could lead to new treatments. We are developing technologies to find them faster.

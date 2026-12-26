@@ -11,7 +11,9 @@ const show=(p,top=true)=>{
   document.querySelectorAll("#menu a").forEach(a=>{const x=a.getAttribute("href");p===x.replace(/(.)\/$/,"$1")||p.startsWith(x.replace(/\/$/,"")+"/")?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current")});
   document.getElementById("menu").removeAttribute("data-open");document.getElementById("menu-btn").setAttribute("aria-expanded","false");
   fill();if(top)scrollTo({top:0,behavior:"instant"})};
-const route=()=>{const h=location.hash.slice(1);if(h==="main")return;const p=h?byName[h]:"/";if(p)show(p)};
+const route=()=>{const h=location.hash.slice(1);if(h==="main")return;const p=h?byName[h]:"/";if(p)return show(p);
+  // A bookmark on a page, such as a research project
+  if(!document.getElementById(h)){const q=Object.keys(pages??{}).find(k=>pages[k].m.includes(`<h2 id="${h}"`));if(q){show(q);document.getElementById(h).scrollIntoView({behavior:"instant"})}}};
 addEventListener("hashchange",route);
 document.addEventListener("click",e=>{const a=e.target.closest('a[href^="/"]');if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();ready.then(()=>{const p=a.getAttribute("href").replace(/(.)\/$/,"$1");if(location.hash.slice(1)===name(p)){show(p)}else{location.hash=name(p)}})});
 const ready=fetch("./f/pages.json").then(r=>r.json()).then(j=>{pages=j;for(const p in j)byName[name(p)]=p;if(location.hash)route()});

@@ -3,7 +3,6 @@ title: DNA virus-like particles
 panel: DNA-VLPs
 area: drug-delivery
 order: 1
-summary: DNA nanoparticles built on the same plan as a virus, to carry drugs into the cells we choose.
 figure: /src/assets/research/surface-chemistry.png
 caption: Three shapes of DNA nanoparticle under a transmission electron microscope.
 ---

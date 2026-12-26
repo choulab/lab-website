@@ -1,20 +1,52 @@
 ---
-// A research area: its opening paragraph, then a link to each project's page.
+// A research area: its opening paragraph, then its projects. The left panel links to each project on the page.
+import { Image } from "astro:assets";
 import { render, type CollectionEntry } from "astro:content";
-import ResearchPanel from "./ResearchPanel.astro";
+import Panel from "../layouts/Panel.astro";
 import Icon from "./Icon.astro";
-import { getProjects } from "../lib/content";
+import { getAreas, getProjects } from "../lib/content";
 interface Props { area: CollectionEntry<"research"> }
 const { area } = Astro.props;
+const here = `/research/${area.id}/`;
+const links = (await getAreas()).map((a) => [a.data.title, `/research/${a.id}/`] as [string, string]);
 const { Content } = await render(area);
-const projects = await getProjects(area.id);
+const projects = await Promise.all((await getProjects(area.id)).map(async (p) => ({ ...p, Text: (await render(p)).Content })));
+const sections = projects.map((p) => [p.data.panel ?? p.data.title, p.id] as [string, string]);
 ---
-<ResearchPanel area={area.id} title={area.data.title} description={area.data.summary}>
+<Panel heading="Research" title={area.data.title} description={area.data.summary} links={links} current={here} canonical={here} sections={sections}>
   <h1 class="text-3xl leading-tight sm:text-4xl">{area.data.title}</h1>
   <div class="prose mt-5 measure text-lg"><Content /></div>
-  <ul class="highlights border-line">
-    {projects.map((p) => (
-      <li class="border-line"><a href={`/research/${area.id}/${p.id}/`} class="group"><Icon name={p.id} class="art text-head" /><div><h2 class="text-2xl leading-tight group-hover:underline group-hover:decoration-accent group-hover:decoration-2 group-hover:underline-offset-6">{p.data.title}</h2><p class="mt-2 text-quiet">{p.data.summary}</p></div></a></li>
-    ))}
-  </ul>
-</ResearchPanel>
+  {projects.map(({ id, data, Text }) => (
+    <section class="project border-t border-line" aria-labelledby={id}>
+      <h2 id={id} class="text-2xl sm:text-[1.8rem]">{data.title}</h2>
+      <div class="prose measure"><Icon name={id} class="art text-head" /><Text /></div>
+      {data.figure && (
+        <figure class="mt-8">
+          <Image src={data.figure} width={1200} widths={[600, 1200]} sizes="38rem" alt={data.caption ?? `Figure for ${data.title}`} class="h-auto w-full bg-white" />
+          {data.caption && <figcaption class="mt-3 measure text-[0.95rem] text-quiet">{data.caption}</figcaption>}
+        </figure>
+      )}
+    </section>
+  ))}
+  <script is:inline>
+    {
+      // Marks the project being read in the left panel.
+      const links = [...document.querySelectorAll(".sections a")];
+      const heads = links.map((a) => document.getElementById(a.hash.slice(1)));
+      let picked = null; // a clicked project stays marked until the visitor scrolls on
+      const mark = () => {
+        const line = innerHeight / 3, atEnd = scrollY > 0 && innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+        const i = picked ?? (atEnd ? heads.length - 1 : heads.findLastIndex((h) => h.getBoundingClientRect().top <= line));
+        links.forEach((a, n) => (n === i ? a.setAttribute("aria-current", "location") : a.removeAttribute("aria-current")));
+      };
+      const pick = (i) => { picked = i < 0 ? null : i; mark(); };
+      links.forEach((a, i) => a.addEventListener("click", () => pick(i)));
+      for (const e of ["wheel", "touchmove", "keydown", "pointerdown"]) addEventListener(e, () => { picked = null; }, { passive: true });
+      addEventListener("scroll", mark, { passive: true });
+      addEventListener("resize", mark);
+      const fromAddress = () => pick(heads.findIndex((h) => `#${h.id}` === location.hash));
+      addEventListener("hashchange", fromAddress);
+      fromAddress();
+    }
+  </script>
+</Panel>

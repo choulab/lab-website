@@ -2,7 +2,6 @@
 title: Cancer vaccines
 area: immuno-materials
 order: 1
-summary: DNA nanoparticles that teach T cells to recognize a tumour.
 figure: /src/assets/research/lymph-node-targeting.png
 caption: DNA nanoparticles (orange) in a lymph node. Cell nuclei are blue.
 ---
