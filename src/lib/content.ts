@@ -54,3 +54,7 @@ export async function getPublications() {
 }
 
 export const getAreas = async () => (await getCollection("research")).sort((a, b) => a.data.order - b.data.order);
+
+/** The projects in one area, in order. */
+export const getProjects = async (area: string) =>
+  (await getCollection("projects", (p) => p.data.area.id === area)).sort((a, b) => a.data.order - b.data.order);

@@ -32,9 +32,9 @@
 /publication-type/*          /publications/             301
 /publication_types/*         /publications/             301
 /resource/*                  /resources/                301
-/projects/rx-nanomaterials/*  /research/  301
-/projects/rx-immunomodulation/*  /research/  301
-/projects/rx-vaccines/*  /research/  301
+/projects/rx-nanomaterials/*  /research/drug-delivery/  301
+/projects/rx-immunomodulation/*  /research/immuno-materials/  301
+/projects/rx-vaccines/*  /research/immuno-materials/#cancer-vaccines  301
 /projects/dx-probe-design/*  /research/  301
 /projects/dx-cellphenotype/*  /research/  301
 /projects/dx-biocomputation/*  /research/  301

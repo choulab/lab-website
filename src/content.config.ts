@@ -90,7 +90,8 @@ const projects = defineCollection({
   loader: md("projects"),
   schema: ({ image }) =>
     z.object({
-      title: z.string(),
+      title: z.string(), // the heading on the page
+      panel: z.string().optional(), // a shorter name for the left panel
       area: reference("research"),
       order: z.number(),
       figure: image().optional(),

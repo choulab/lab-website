@@ -1,7 +1,7 @@
 ---
-title: Drug delivery
+title: Overcoming drug delivery barriers
 order: 1
-summary: Genome, surface chemistry and spike design for DNA virus-like particles.
+summary: DNA nanoparticles modelled on viruses, and the tools to follow them through the body.
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Most nanoparticles injected into the bloodstream end up in the liver, which is a problem if the disease is somewhere else. The liver is only one hurdle. A nanoparticle also has to survive the enzymes in blood, get out of the vessels and enter the right cells. We use DNA to build nanoparticles designed for that trip, and we develop the tools to find out how far they get.

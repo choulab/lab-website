@@ -18,7 +18,7 @@ const head = "flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2";
     <h2 id="areas" class="section-title">Research areas</h2>
     <ul class="areas-list mt-12">
       {areas.map((a) => (
-        <li><a href={`/research/${a.id}/`} class="group block"><Icon name={a.id} class="h-auto w-48 text-head" /><h3 class="mt-7 text-2xl leading-tight group-hover:underline group-hover:decoration-accent group-hover:decoration-2 group-hover:underline-offset-6">{a.data.title}</h3><p class="mt-2.5 max-w-[34ch] text-quiet">{a.data.summary}</p></a></li>
+        <li><a href={`/research/${a.id}/`} class="group block"><Icon name={a.id} class="h-auto w-48 text-head" /><h3 class="mt-7 text-2xl leading-tight group-hover:underline group-hover:decoration-accent group-hover:decoration-2 group-hover:underline-offset-6">{a.data.title}</h3><p class="mt-2.5 max-w-[34ch] text-pretty text-quiet">{a.data.summary}</p></a></li>
       ))}
     </ul>
   </section>
