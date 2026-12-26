@@ -1,6 +1,7 @@
 ---
 name: Ryan Lee
 status: alumni
+degree: ""
 start: "2019"
 end: "2026"
 now: "Co-Founder, Scry Bio"
