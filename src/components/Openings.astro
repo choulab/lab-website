@@ -1,23 +1,19 @@
 ---
-// Current openings: the projects we are recruiting for, then undergraduate projects. The left panel links to both.
+// Current openings: the projects we are recruiting for.
 import Panel from "../layouts/Panel.astro";
 import { joinLinks } from "../lib/join";
+import { inline } from "../lib/content";
 import join from "../data/join.json";
 const path = "/join/openings/";
-const { openings, undergraduate } = join;
-const sections: [string, string][] = [["Projects we are recruiting for", "projects"], ["Undergraduate projects", "undergraduate-projects"]];
+const { openings } = join;
 ---
-<Panel heading="Join Us" title="Current openings" links={joinLinks} current={path} canonical={path} sections={sections}>
+<Panel heading="Join Us" title="Current openings" links={joinLinks} current={path} canonical={path}>
   <h1 class="text-3xl leading-tight sm:text-4xl">Current openings</h1>
   <div class="prose mt-5 measure">{openings.intro.map((t) => <p>{t}</p>)}</div>
   <section class="mt-10 border-t border-line pt-8" aria-labelledby="projects">
     <h2 id="projects" class="text-2xl sm:text-[1.8rem]">Projects we are recruiting for</h2>
     <p class="prose mt-4 measure">{openings.note}</p>
-    {openings.items.map((it) => <div class="mt-7"><h3 class="text-xl">{it.title}</h3><p class="prose mt-2 measure">{it.text}</p></div>)}
-  </section>
-  <section class="mt-10 border-t border-line pt-8" aria-labelledby="undergraduate-projects">
-    <h2 id="undergraduate-projects" class="text-2xl sm:text-[1.8rem]">Undergraduate projects</h2>
-    <div class="prose mt-4 measure">{undergraduate.intro.map((t) => <p>{t}</p>)}</div>
+    {openings.items.map((it) => <div class="mt-7"><h3 class="text-xl">{it.title}</h3><p class="prose mt-2 measure" set:html={inline(it.text)} /></div>)}
   </section>
   <p class="mt-10 border-t border-line pt-8"><a class="link" href="/join/how-to-apply/">How to apply</a></p>
 </Panel>
