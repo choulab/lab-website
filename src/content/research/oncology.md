@@ -1,7 +1,7 @@
 ---
 title: Physical tools for oncology
 order: 3
-summary: Mapping cell surfaces for new drug targets, and testing treatments on living tumour tissue.
+summary: Mapping cell surfaces for new immunotherapy targets, and testing treatments on living tumour tissue.
 ---
 
-A tumour is a crowded place. Its cells push against the tissue around them, touch their neighbours and meet immune cells at close range. These contacts affect how a cancer grows and how it responds to treatment, but they are hard to study in cells spread thinly on plastic. We build tools that get closer to the real thing. Some map the proteins on the surface of cells. Others keep pieces of a patient's tumour alive in the lab.
+Physics and engineering have a long history in cancer research. They are how the field learned to put numbers on the forces inside a tumour, to see what it is doing, and to catch it sooner — work that runs from basic biology through to the clinic. We build tools at the treatment end of that range: ones that show which molecules a therapy could aim at, and ones that let drugs and drug combinations be tried on human tumour tissue while the choice is still open.

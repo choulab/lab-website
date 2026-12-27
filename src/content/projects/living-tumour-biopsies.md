@@ -4,6 +4,10 @@ area: oncology
 order: 2
 ---
 
-Two people with the same cancer can take the same drug and have very different outcomes. We would like to know who will benefit before treatment starts. One way is to try the drugs on the patient's own tumour first. To do that, we take small pieces of tumour removed during a biopsy or surgery and keep them alive in the lab.
+No two patients' tumours respond to a drug the same way, which is why treatment should be personalised rather than averaged over a trial population. That means testing drugs on a patient's own tumour first. Rare cancers show the gap most sharply: sarcomas are highly varied, excluded from most clinical trials, and their treatment has barely moved in decades.
 
-For drug testing, we are building 3D tissue arrays that hold many pieces side by side, so that we can try many drugs at once. We also make hydrogels, which are soft, mostly water, and in our case held together by DNA. Because we can tune how stiff they are, we can ask how the feel of the surrounding tissue affects whether a tumour grows or spreads.
+So we build tumour models from patients' own tissue. A fragment taken straight from surgery is cultured ex vivo with its immune cells, supporting tissue and architecture intact. Tumours differ widely in their extracellular matrix, so we engineer hydrogels to hold each one in an environment that resembles its own.
+
+We are now building high-throughput three-dimensional culture, so that this kind of personalised discovery and drug screening can be automated rather than run tumour by tumour.
+
+This work is done with Dr Kim Tsoi's group.

@@ -1,10 +1,9 @@
 ---
-title: Mapping the cell surface
-panel: Surfaceome mapping
+title: Surfaceome mapping
 area: oncology
 order: 1
 ---
 
-The proteins that cover a cell are together called its surfaceome. Many cancer immunotherapies work by latching onto one of them, so finding new ones could lead to new treatments. We are developing technologies to find them faster.
+Cell therapies and immunotherapies act on the surfaceome. A CAR T cell finds its antigen on a cell surface, a checkpoint antibody finds its receptor there, and a bispecific holds two surfaces together — so mapping the surfaceome is a route to the next immunotherapy targets. The difficulty is that the proteins which matter are often the ones a cell gathers only when it touches another cell, and a cultured cell never meets one.
 
-One question we ask is how nanoparticles get into cells. They enter through molecules on the surface, and often nobody knows which ones. If we did, we could design a nanoparticle for one type of cell on purpose instead of by trial and error. We are also mapping the proteins that come together when two cells touch, for instance when a T cell meets a tumour cell. Some of those may turn out to be good targets for immunotherapy.
+So we build the contact ourselves. DNA lets us present many copies of a signalling molecule at a chosen number and spacing, making a surface that a cell engages as it would another cell. We can then identify the proteins the cell brings to that interface rather than the ones we expected. We also ask it in reverse: if the surface stays the same and the cell's state changes, does it bring different proteins?
