@@ -13,7 +13,6 @@ education:
   institution: University of North Carolina at Chapel Hill and North Carolina State University
   year: 2026
 links:
-  email: sa.ly@mail.utoronto.ca
   scholar: https://scholar.google.ca/citations?user=T7wTfrkAAAAJ&hl=en
 ---
 

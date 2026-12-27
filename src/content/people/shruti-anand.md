@@ -13,7 +13,6 @@ education:
   institution: University of Toronto
   year: 2026
 links:
-  email: shruti.anand@mail.utoronto.ca
   github: https://github.com/anandshruti22
 ---
 

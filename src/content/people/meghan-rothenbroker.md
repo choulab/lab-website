@@ -15,8 +15,6 @@ education:
 - degree: BHSc in Health Sciences
   institution: McMaster University
   year: 2017
-links:
-  email: meghan.rothenbroker@mail.utoronto.ca
 citedAs:
 - Rothenbroker M
 ---

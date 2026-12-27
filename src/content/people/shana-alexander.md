@@ -13,7 +13,6 @@ education:
   institution: Western University
   year: 2021
 links:
-  email: shana.alexander@mail.utoronto.ca
   twitter: https://twitter.com/shanalexander4
 citedAs:
 - Alexander S

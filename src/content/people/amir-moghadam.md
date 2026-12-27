@@ -13,7 +13,6 @@ education:
   institution: Ferdowsi University of Mashhad, Iran
   year: 2021
 links:
-  email: amir.moghaddam@mail.utoronto.ca
   twitter: https://twitter.com/iYabbaDabbaDoo
   scholar: https://scholar.google.ca/citations?user=IIj8XQ0AAAAJ&hl=en
 citedAs:

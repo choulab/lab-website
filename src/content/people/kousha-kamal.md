@@ -13,8 +13,6 @@ education:
 - degree: BSc in Biological Sciences
   institution: University of Manitoba
   year: 2022
-links:
-  email: kousha.kamal@mail.utoronto.ca
 citedAs:
 - Kamal K
 ---

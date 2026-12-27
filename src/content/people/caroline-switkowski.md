@@ -13,8 +13,6 @@ education:
 - degree: HBSc in Life Sciences
   institution: University of Toronto
   year: 2025
-links:
-  email: caroline.switkowski@mail.utoronto.ca
 ---
 
 Caroline is a direct-entry PhD student at the Institute of Biomedical Engineering at the University of Toronto, co-supervised by Dr. Leo Chou and Dr. Kim Tsoi, a sarcoma specialist and surgeon-investigator at Mount Sinai Hospital. Her research interests include disease modelling, cancer therapeutics, and biomaterials.

@@ -15,8 +15,6 @@ education:
 - degree: MHS in Molecular Microbiology and Immunology
   institution: Johns Hopkins University
   year: 2025
-links:
-  email: ziji.guo@mail.utoronto.ca
 citedAs:
 - Guo Z
 ---

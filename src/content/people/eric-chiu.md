@@ -12,8 +12,6 @@ education:
 - degree: BS in Pharmacology and Toxicology
   institution: University of Toronto
   year: 2024
-links:
-  email: ericsy.chiu@mail.utoronto.ca
 citedAs:
 - Chiu ESY
 ---

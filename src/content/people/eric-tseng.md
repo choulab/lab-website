@@ -12,8 +12,6 @@ education:
 - degree: BASc in Engineering Science
   institution: University of Toronto
   year: 2020
-links:
-  email: chungyi.tseng@mail.utoronto.ca
 citedAs:
 - Tseng CY
 ---

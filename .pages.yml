@@ -59,7 +59,7 @@ content:
         label: Links
         type: object
         fields:
-          - { name: email, type: string }
+          - { name: email, label: "Email (Leo only: students' emails stay off the site)", type: string }
           - { name: scholar, type: string }
           - { name: orcid, type: string }
           - { name: linkedin, type: string }

@@ -12,8 +12,6 @@ education:
 - degree: BHSc in Health Sciences and Biology
   institution: Western University
   year: 2022
-links:
-  email: farshad.murtada@utoronto.ca
 citedAs:
 - Murtada F
 ---
