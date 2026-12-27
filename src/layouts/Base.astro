@@ -32,6 +32,10 @@ const url = new URL(canonical ?? Astro.url.pathname, Astro.site).href;
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={url} />
+    <meta property="og:image" content={new URL("/icon-512.png", Astro.site).href} />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta property="og:image:alt" content="Chou Lab logo" />
     <meta name="twitter:card" content="summary" />
     <script is:inline>
       {

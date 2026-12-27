@@ -124,7 +124,6 @@ main{flex:1 0 auto;min-width:0}
 .resource ul{margin-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem 1.75rem}
 .contact{margin-top:2.25rem;padding-top:2.25rem;display:grid;gap:2.5rem}
 .contact dl>div+div{margin-top:2rem}
-.contact-photo{aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:1rem}
 .areas-list{display:grid;gap:3.5rem 2rem}
 /* Projects under the open research area in the left panel */
 .sections{padding-bottom:.9rem;margin-left:1.975rem}

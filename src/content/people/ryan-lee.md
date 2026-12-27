@@ -1,7 +1,7 @@
 ---
 name: Ryan Lee
 status: alumni
-degree: ""
+degree: "PhD studies"
 start: "2019"
 end: "2026"
 now: "Co-Founder, start-up"
