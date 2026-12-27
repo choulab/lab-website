@@ -1,0 +1,6 @@
+---
+import Area from "../../components/Area.astro";
+import { getAreas } from "../../lib/content";
+const [first] = await getAreas();
+---
+<Area area={first} />

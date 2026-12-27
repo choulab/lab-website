@@ -1,0 +1,6 @@
+---
+import NewsYear from "../../components/NewsYear.astro";
+import { getNewsYears } from "../../lib/content";
+export const getStaticPaths = async () => (await getNewsYears()).map((year) => ({ params: { year: String(year) }, props: { year } }));
+---
+<NewsYear year={Astro.props.year} />

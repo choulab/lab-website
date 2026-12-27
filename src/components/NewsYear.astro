@@ -1,0 +1,14 @@
+---
+import Panel from "../layouts/Panel.astro";
+import NewsRow from "./NewsRow.astro";
+import { getNews, getNewsYears, yearOf } from "../lib/content";
+interface Props { year: number }
+const { year } = Astro.props;
+const links = (await getNewsYears()).map((y) => [String(y), `/news/${y}/`] as [string, string]);
+const posts = (await getNews()).filter((p) => yearOf(p.data.date) === year);
+const here = `/news/${year}/`;
+---
+<Panel heading="News" title={`News ${year}`} links={links} current={here} canonical={here} numbered={false}>
+  <h1 class="text-3xl leading-tight sm:text-4xl">{year}</h1>
+  <ul class="mt-3 divide-y divide-line">{posts.map((post) => <NewsRow post={post} />)}</ul>
+</Panel>

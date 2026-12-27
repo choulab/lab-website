@@ -1,0 +1,9 @@
+---
+// Line drawings from src/assets/icons. They take the text and accent colours, so they follow light and dark mode.
+interface Props { name: string; class?: string }
+const { name, class: cls = "" } = Astro.props;
+const files = import.meta.glob<string>("../assets/icons/*.svg", { query: "?raw", import: "default", eager: true });
+const svg = files[`../assets/icons/${name}.svg`];
+if (!svg) throw new Error(`No icon called "${name}" in src/assets/icons`);
+---
+<Fragment set:html={svg.trim().replace("<svg", `<svg class="${cls}"`)} />

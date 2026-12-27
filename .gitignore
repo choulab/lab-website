@@ -1,4 +1,8 @@
-public/
-.idea/
-themes/academic
-themes/academic
+dist/
+.astro/
+node_modules/
+.DS_Store
+*.log
+
+# claude.ai preview
+preview/

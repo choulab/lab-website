@@ -1,0 +1,9 @@
+---
+import type { Person } from "../lib/content";
+interface Props { person: Person; as: "li" | "p" }
+const { person, as: Tag } = Astro.props;
+const names = { scholar: "Google Scholar", orcid: "ORCID", linkedin: "LinkedIn", twitter: "X", github: "GitHub", website: "Website" } as const;
+const links = person.data.links;
+---
+{links.email && <Tag><a class="link" href={`mailto:${links.email}`}>{links.email}</a></Tag>}
+{(Object.keys(names) as (keyof typeof names)[]).filter((k) => links[k]).map((k) => <Tag><a class="link" href={links[k]} target="_blank" rel="noopener">{names[k]}</a></Tag>)}

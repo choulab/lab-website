@@ -1,0 +1,11 @@
+---
+import Base from "../layouts/Base.astro";
+import PageTitle from "../components/PageTitle.astro";
+import { Image } from "astro:assets";
+import site from "../data/site.json";
+// The photo appears when src/assets/site/ holds a file named contact.jpg (or .png, .webp).
+const photo = Object.values(import.meta.glob<{ default: ImageMetadata }>("../assets/site/contact.{jpg,jpeg,png,webp}", { eager: true }))[0]?.default;
+---
+<Base title="Contact">
+<div class="wrap min-h-[45vh] pt-10 pb-20 sm:pt-14 sm:pb-24"><PageTitle title="Contact" /><div class="contact border-t border-line"><dl class="text-lg leading-relaxed"><div><dt class="font-serif text-2xl font-medium text-head">Visiting and mailing address</dt><dd class="mt-3">Chou Lab<br>Institute of Biomedical Engineering<br>University of Toronto<br>Rosebrugh Building, Room 420<br>164 College Street<br>Toronto, Ontario M5S 3G9<br>Canada</dd></div><div><dt class="font-serif text-2xl font-medium text-head">Email</dt><dd class="mt-3"><a class="link" href={`mailto:${site.email}`}>{site.email}</a></dd></div><div><dt class="font-serif text-2xl font-medium text-head">Directions</dt><dd class="mt-3">We are on the 4th floor of the Rosebrugh Building.<br><a class="link" href={site.map} target="_blank" rel="noopener">Find us on Google Maps</a></dd></div></dl>{photo && <Image src={photo} width={1200} height={900} widths={[600, 1200]} sizes="(max-width: 767px) 100vw, 38rem" fit="cover" alt="The Rosebrugh Building beside the bamboo garden" class="aspect-[4/3] h-auto w-full object-cover" />}</div></div>
+</Base>

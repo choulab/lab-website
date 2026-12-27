@@ -1,0 +1,77 @@
+{
+  "openings": {
+    "intro": [
+      "We are always looking for highly creative and driven people to join us. We strive to create a collaborative and supportive environment for research & innovation. We embrace transparency, sharing, communication, and collaboration. If you have any questions about our work or you are interested in joining us, please feel free to get in touch with us!",
+      "Science is hard, but it should also be really fun. You could be doing many different things in life, and you chose science, so we are here to make sure that choice is as rewarding as can be (and it will be!). To do that, we work together to create a lab environment that is supportive, collaborative, and dynamic, and ensure that all of its team members are driven, curious, passionate, and participatory. In addition to scientific excellence, our goal is to make every one of our team members become the best version of themselves through this training experience."
+    ],
+    "items": [
+      {
+        "title": "How receptor spacing switches on B and T cells",
+        "text": "We use DNA origami to set the spacing between receptors on the surface of B and T cells. We then ask which surface proteins gather around them (the surface interactome), and how that changes signalling and cell state."
+      },
+      {
+        "title": "How existing antibodies change nanoparticle delivery",
+        "text": "Some patients may already carry antibodies against a nanoparticle before they are ever treated with it. We have studied how [antigen spacing](https://doi.org/10.1021/acsnano.4c11183) affects the formation of antibody-antigen complexes. We are now learning how those immune complexes change how quickly the nanoparticle is cleared and what the immune system does next."
+      },
+      {
+        "title": "Finding the receptors that let nanoparticles into cells",
+        "text": "Nanoparticles enter cells through molecules on the surface, and often nobody knows which ones. If we find them, we can design nanoparticles for one type of cell on purpose."
+      },
+      {
+        "title": "DNA virus-like particles that deliver genome editors",
+        "text": "We build [DNA nanoparticles](https://doi.org/10.1016/j.tibtech.2026.07.002) that borrow their design from viruses. This project adapts them to carry genome editors into cells."
+      },
+      {
+        "title": "DNA hydrogels that keep tumour tissue alive",
+        "text": "We make soft gels held together by DNA to support small pieces of tumour in the lab. Tuning their stiffness lets us ask how the surrounding tissue affects tumour growth."
+      },
+      {
+        "title": "Following DNA origami vaccines to the lymph nodes",
+        "text": "A cancer vaccine has to reach the lymph nodes, where T cells are trained. We use [origamiFISH](https://doi.org/10.1038/s41565-023-01449-5) and its flow cytometry version, [origamiFISH-Flow](https://doi.org/10.1002/smll.202400236), to learn how the design of a DNA origami vaccine changes what arrives."
+      }
+    ],
+    "note": "These projects are open to postdoctoral fellows, graduate students and undergraduates. When you write, tell us which one interests you.",
+    "funding": "Our research has been funded by the Canadian Institutes of Health Research (CIHR), the Natural Sciences and Engineering Research Council (NSERC), the Cancer Research Society, the Canadian Cancer Society and the Acceleration Consortium."
+  },
+  "apply": [
+    {
+      "title": "Postdoctoral fellows",
+      "text": "Prospective postdoctoral fellows should send Leo an email and discuss your research interests (include your CV and contact details of three references). It would be great if you can suggest potential topics you are interested in working on. You're certainly not bound by this, it is merely a starting point of conversation.\n\nWe interview candidates when their research interests fit well with the lab's current projects and funding opportunities."
+    },
+    {
+      "title": "Graduate students",
+      "text": "We are always looking for highly motivated students with a passion for engineering biology and developing new biomedical technologies to join our mission-driven and dynamic work environment. Prospective students should send Leo an email to introduce yourself, what your interests are, along with your up-to-date CV and transcript.\n\nPlease also visit the BME website for [graduate admissions instructions](https://bme.utoronto.ca/prospective-student/admission-to-graduate-studies/). If you look like a potential good fit, Leo will reply with his availability to schedule an interview."
+    },
+    {
+      "title": "Undergraduate students",
+      "text": "We welcome undergraduates from Canada and abroad, and have hosted both. Our lab can also sponsor undergraduate design competitions and thesis projects.\n\nA commitment of 8 to 12 months is necessary. Some students start in the summer on a scholarship and continue into the fall, but we do not take students for the summer only. Please look into these scholarships, which can support the summer part:\n\n- [NSERC Undergraduate Student Research Awards (USRA)](https://bme.utoronto.ca/prospective-student/undergraduate-research-award/), for Canadian citizens and permanent residents\n- [Engineering Science Research Opportunities Program (ESROP)](https://engsci.utoronto.ca/research-and-work/summer-research/esrop-u-of-t-2/), for U of T Engineering Science students\n- [Mitacs Globalink Research Internship](https://www.mitacs.ca/our-programs/globalink-research-internship-students/), for students at eligible universities outside Canada\n\nEmail Leo early in the year to introduce yourself and your interests, along with your CV and transcript."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "getting-help",
+      "question": "How does the lab work together, and is it easy to get help?",
+      "answer": "Yes, it is easy to get help here. Leo meets with everyone every two weeks in subgroups, and the whole group meets every week. First-year students also meet with Leo weekly in their first term.\n\nThere are plenty of opportunities to talk in between, so students who are stuck, or excited about a result, can always come and talk."
+    },
+    {
+      "id": "collaboration",
+      "question": "How does collaboration work in the lab?",
+      "answer": "Every student has ownership of their own project, so you will always have something that is yours. Our projects also overlap in many places, and collaborations grow organically from there. You will have plenty of people around you to share ideas and skills with."
+    },
+    {
+      "id": "introductory-email",
+      "question": "How should undergraduates and prospective graduate students approach a PI and write an introductory email?",
+      "answer": "Be yourself. The emails Leo enjoys most are authentic ones that say who you are and what your own personal brand is. Please write it in your own words, and never send AI slop.\n\nThese questions are a good place to start:\n\n- Why does our lab make sense as your next step, given your past experience and expertise?\n- What do you hope to achieve?\n- What are your future ambitions?\n\nLeo shares more advice in [this interview with BME](https://bme.utoronto.ca/news/how-to-approach-professors-when-applying-to-graduate-school/)."
+    },
+    {
+      "id": "background",
+      "question": "What background or prerequisites do I need to join the lab?",
+      "answer": "There is no single right background. Our work is interdisciplinary, and we welcome skills from all disciplines. Hands-on skills are a plus. If you are not sure how yours would fit, write to Leo and he can help you figure it out."
+    },
+    {
+      "id": "mentorship",
+      "question": "What is Leo's mentorship style?",
+      "answer": "Leo is very hands-on with the science and hands-off with how you manage your time. He sets high expectations and will challenge you, but he is also your biggest ally and supporter.\n\nHe meets with each student one-on-one twice a year to set development goals and three times a year to discuss project strategy. He also meets with everyone every two weeks in subgroups.\n\nLeo wants you to own your project. That means learning to spot gaps, form hypotheses, design experiments and defend your ideas. First-year students get closer guidance and build their projects together as a cohort, with weekly meetings in the first term.\n\nYou will do well here if you are curious, open to feedback and willing to take initiative."
+    }
+  ]
+}

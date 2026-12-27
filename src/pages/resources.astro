@@ -1,0 +1,19 @@
+---
+import Base from "../layouts/Base.astro";
+import PageTitle from "../components/PageTitle.astro";
+import Icon from "../components/Icon.astro";
+import resources from "../data/resources.json";
+import { inline, newTab } from "../lib/content";
+---
+<Base title="Resources">
+  <div class="wrap min-h-[45vh] pt-10 pb-20 sm:pt-14 sm:pb-24">
+    <PageTitle title="Resources" />
+    {resources.map((group) => (
+      <section class="mt-10 border-t border-line pt-8"><h2 class="text-2xl">{group.heading}</h2>
+        {group.items.map((r) => (
+          <article class="resource"><div class="resource-art text-head"><Icon name={r.icon} /></div><div><h3>{r.title}</h3><p class="prose measure">{r.text}</p><ul>{r.links.map((l) => <li><a class="link" href={l.href} target="_blank" rel="noopener" set:html={inline(l.label) + newTab} /></li>)}</ul></div></article>
+        ))}
+      </section>
+    ))}
+  </div>
+</Base>
