@@ -10,4 +10,4 @@ So we build tumour models from patients' own tissue. A fragment taken straight f
 
 We are now building high-throughput three-dimensional culture, so that this kind of personalised discovery and drug screening can be automated rather than run tumour by tumour.
 
-This work is done with Dr Kim Tsoi's group.
+This work is done with [Dr Kim Tsoi](https://uoftorthopaedics.ca/directory/faculty/surgeons/tsoi-kim/)'s group.
