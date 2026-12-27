@@ -3,14 +3,14 @@
 
 /* Colours. To change the look, edit these two lists. */
 :root {
-  --page:#fbfaf7;
-  --band:#e6ebf4;
-  --line:#d5d8df;
+  --page:#f5f3ed;
+  --band:#e1e6ef;
+  --line:#cfd2d8;
   --ink:#1b2130;
   --quiet:#565d6e;
   --head:#1e3765;
   --link:#1e3765;
-  --accent:#b8510b;
+  --accent:#ad4b09;
   --mark:#262262;
   --tag-primary:#1e3765;
   --tag-primary-bg:#dfe7f5;
@@ -22,7 +22,7 @@
   --tag-preprint-bg:#fae6d0;
   --blue:#1e3765;
   color-scheme:light;
-  --card:#fff;
+  --card:#fbfaf6;
 }
 :root[data-mode="dark"] {
   --page:#10172a;
