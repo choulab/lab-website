@@ -37,6 +37,7 @@ const newTab = () => (/** @type {any} */ tree) => {
 export default defineConfig({
   site: "https://choulab.org",
   trailingSlash: "always",
+  compressHTML: true, // Astro 7 otherwise drops spaces between inline elements
   markdown: { rehypePlugins: [newTab] },
   integrations: [sitemap(), dropUnusedOriginals],
   vite: { plugins: [tailwindcss()] },
