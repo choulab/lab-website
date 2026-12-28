@@ -174,7 +174,7 @@ html:has(#lb[open]){overflow:hidden}
 #to-top:hover{border-color:var(--accent);background:var(--accent)}
 #to-top svg{width:1.35rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 /* Desktop: just outside the right edge of the content (.wrap) when there is room */
-@media (min-width:64rem){#to-top{right:max(1.25rem,calc(50% - 40.75rem));bottom:2rem;width:3rem;height:3rem}}
+@media (min-width:64rem){#to-top{right:max(1.25rem,calc(50% - 43rem));bottom:2rem;width:3rem;height:3rem}}
 @media (prefers-reduced-motion:reduce){.zoom img,#to-top{transition:none}}
 @media (min-width:40rem){.project .art{float:left;margin:.35rem 1.6rem .75rem 0}.project .art+p{margin-top:0}#lb figure{padding:4rem 4.5rem 1.5rem}.panel-title{font-size:1.75rem}.intro{padding-top:5rem}.intro p{font-size:1.75rem;line-height:1.4}.areas{padding-block:4.5rem 5rem}}
 @media (min-width:48rem){.areas-list{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto auto}.areas-list>li,.areas-list>li>a{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;align-content:start}.areas-list h3{align-self:start}.pi{grid-template-columns:17rem minmax(0,1fr)}.pi>a{position:relative}.pi>a img{position:absolute;inset:0;aspect-ratio:auto}.pi>div{padding:2rem 2.25rem 2.25rem}.resource{grid-template-columns:22rem minmax(0,1fr);gap:3rem;align-items:center}.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:3rem}}
