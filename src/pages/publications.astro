@@ -8,7 +8,7 @@ const pubs = await getPublications();
 const years = [...new Set(pubs.map((p) => yearOf(p.entry.data.date)))];
 const types = [["", "All"], ["primary", "Primary Research"], ["review", "Review"], ["editorial", "Editorial"], ["preprint", "Preprint"]];
 ---
-<Base title="Publications">
+<Base title="Publications" prominentToTop>
   <div class="wrap pt-10 pb-20 sm:pt-14 sm:pb-24">
     <PageTitle title="Publications"><a class="link" href={site.scholar} target="_blank" rel="noopener">Google Scholar<span class="sr-only"> (opens in a new tab)</span></a></PageTitle>
     <div id="filters" class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 border-y border-line py-3">
