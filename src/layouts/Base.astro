@@ -10,8 +10,8 @@ import Footer from "../components/Footer.astro";
 import ToTop from "../components/ToTop.astro";
 import Lightbox from "../components/Lightbox.astro";
 
-interface Props { title?: string; description?: string; canonical?: string; prominentToTop?: boolean }
-const { title, description = site.description, canonical, prominentToTop } = Astro.props;
+interface Props { title?: string; description?: string; canonical?: string }
+const { title, description = site.description, canonical } = Astro.props;
 const pageTitle = title ? `${title} | ${site.name}` : site.longName;
 const url = new URL(canonical ?? Astro.url.pathname, Astro.site).href;
 ---
@@ -50,7 +50,7 @@ const url = new URL(canonical ?? Astro.url.pathname, Astro.site).href;
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-page focus:p-3">Skip to content</a>
     <Nav />
     <main id="main"><slot /></main>
-    <ToTop prominent={prominentToTop} />
+    <ToTop />
     <Lightbox />
     <Footer />
   </body>

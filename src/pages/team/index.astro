@@ -9,7 +9,7 @@ const { pi, members, alumni } = await getPeople();
 const photos = (await getPosts()).filter((p) => p.data.cover && p.data.categories.includes("lab-life"));
 const years = [...new Set(photos.map((p) => yearOf(p.data.date)))];
 ---
-<Base title="Team" prominentToTop>
+<Base title="Team">
   <div class="wrap pt-10 pb-20 sm:pt-14 sm:pb-24">
     <PageTitle title="Team" />
     <section class="mt-9" aria-labelledby="pi"><div class="pi">
