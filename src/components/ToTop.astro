@@ -1,11 +1,12 @@
 ---
-// Button in the bottom-right corner that returns to the top. It shows once the visitor has scrolled past one and a half screens.
+// Button at the bottom right that returns to the top, the same on every page. It shows after half a screen of scrolling on desktop, and after one and a half on phones and tablets.
 ---
 <button id="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.500 11.500 12 5l6.500 6.500"></path></svg></button>
 <script is:inline>
   {
     const top = document.getElementById("to-top");
-    const show = () => top.toggleAttribute("data-on", scrollY > innerHeight * 1.5);
+    const desktop = matchMedia("(min-width: 64rem)");
+    const show = () => top.toggleAttribute("data-on", scrollY > innerHeight * (desktop.matches ? 0.5 : 1.5));
     addEventListener("scroll", show, { passive: true });
     show();
     top.addEventListener("click", () => {
