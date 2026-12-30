@@ -4,10 +4,8 @@ area: oncology
 order: 2
 ---
 
-No two patients' tumours respond to a drug the same way, which is why treatment should be personalised rather than averaged over a trial population. That means testing drugs on a patient's own tumour first. Rare cancers show the gap most sharply: sarcomas are highly varied, excluded from most clinical trials, and their treatment has barely moved in decades.
+Animal models reproduce human cancers poorly, and only about one in twenty cancer drugs that enter clinical trials is eventually approved. Even approved drugs work well for some patients and not for others. People with rare cancers are particularly affected, because fewer drugs are developed and tested for their diseases.
 
-So we build tumour models from patients' own tissue. A fragment taken straight from surgery is cultured ex vivo with its immune cells, supporting tissue and architecture intact. Tumours differ widely in their extracellular matrix, so we engineer hydrogels to hold each one in an environment that resembles its own.
+We are developing living tumour biopsies, an approach that aims to keep fragments of a patient's tumour alive after surgery or biopsy, with their immune cells, supporting tissue and architecture intact. Tumours differ widely in their extracellular matrix, the material that surrounds and supports their cells, so we engineer hydrogels to hold each fragment in an environment that resembles its own. We are beginning with sarcomas, a varied group of rare cancers, together with [Dr Kim Tsoi](https://uoftorthopaedics.ca/directory/faculty/surgeons/tsoi-kim/)'s group.
 
-We are now building high-throughput three-dimensional culture, so that this kind of personalised discovery and drug screening can be automated rather than run tumour by tumour.
-
-This work is done with [Dr Kim Tsoi](https://uoftorthopaedics.ca/directory/faculty/surgeons/tsoi-kim/)'s group.
+Our goal is to test drugs and drug combinations on tumour models that represent a group of patients, or even a single patient. Combined with bioprinting, automation and high-content imaging, these models could make it possible to screen many treatments directly on human cancers, including those too rare for large clinical trials.
