@@ -18,7 +18,7 @@ const sections = projects.map((p) => [p.data.panel ?? p.data.title, p.id] as [st
   <div class="prose mt-5 measure text-lg"><Content /></div>
   {projects.map(({ id, data, Text }) => (
     <section class="project border-t border-line" aria-labelledby={id}>
-      <h2 id={id} class="text-2xl sm:text-[1.8rem]">{data.title}</h2>
+      <h2 id={id} class="text-2xl sm:text-[1.8rem]">{data.formerly && <span id={data.formerly} />}{data.title}</h2>
       <div class="prose measure"><Icon name={id} class="art text-head" /><Text /></div>
       {data.figure && (
         <figure class="mt-8">

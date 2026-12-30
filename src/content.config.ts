@@ -92,6 +92,7 @@ const projects = defineCollection({
     z.object({
       title: z.string(), // the heading on the page
       panel: z.string().optional(), // a shorter name for the left panel
+      formerly: z.string().optional(), // an old bookmark that should still lead here
       area: reference("research"),
       order: z.number(),
       figure: image().optional(),
